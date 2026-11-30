@@ -1,0 +1,2456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adviento 2026 | Pastoral Universitaria · Diócesis de Cartagena</title>
+  <meta name="description" content="24 días, 24 palabras y oraciones para preparar tu corazón en la universidad. Calendario de Adviento de la Pastoral Universitaria de Cartagena.">
+  <link rel="icon" href="https://static.wixstatic.com/media/f4cf93_e4f0ee442e7b43349ae6c1088bac3592%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/f4cf93_e4f0ee442e7b43349ae6c1088bac3592%7Emv2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Caveat:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ==========================================================================
+       SISTEMA VISUAL JOVEN · PASTORAL UNIVERSITARIA (WEB + INSTAGRAM)
+       Inspirado en los 4 colores de la ventana-cruz del logo oficial y el estilo
+       editorial/collage juvenil de @pastoraluniversitariadc
+       ========================================================================== */
+    :root {
+      /* Los 4 colores oficiales del logo-ventana de Pastoral Universitaria */
+      --pu-blue: #004B9B;         /* Ventana 1 · Semana 1 (Esperanza) */
+      --pu-blue-soft: #E8F1FC;
+      --pu-cyan: #00A9CE;         /* Ventana 2 · Semana 2 (Paz) */
+      --pu-cyan-soft: #E5F8FC;
+      --pu-coral: #F03A47;        /* Ventana 3 · Semana 3 (Alegría / Gaudete) */
+      --pu-coral-soft: #FEECEF;
+      --pu-yellow: #F7BE00;       /* Ventana 4 · Semana 4 (Amor / Navidad) */
+      --pu-yellow-soft: #FFF8DC;
+
+      /* Superficies cálidas juveniles (estilo papel / zine IG) */
+      --pu-paper: #FAF7F0;
+      --pu-white: #FFFFFF;
+      --pu-ink: #121826;
+      --pu-ink-soft: #4B5565;
+      --pu-navy-deep: #0B1B3B;
+      --pu-border: #E6E0D3;
+
+      /* Tipografía */
+      --font-display: 'Bricolage Grotesque', 'Quicksand', system-ui, sans-serif;
+      --font-body: 'Quicksand', system-ui, -apple-system, sans-serif;
+      --font-hand: 'Caveat', cursive;
+
+      /* Radios y sombras táctiles estilo sticker/editorial */
+      --radius-sm: 10px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --shadow-card: 0 4px 16px rgba(18, 24, 38, 0.06);
+      --shadow-pop: 0 8px 0 rgba(18, 24, 38, 0.08);
+      --shadow-dialog: 0 28px 70px rgba(11, 27, 59, 0.28);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--pu-ink);
+      background-color: var(--pu-paper);
+      background-image: radial-gradient(rgba(18, 24, 38, 0.045) 1px, transparent 1px);
+      background-size: 22px 22px;
+      line-height: 1.6;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      margin: 0;
+      line-height: 1.15;
+      color: var(--pu-ink);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: var(--font-body);
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Franja superior con los 4 colores del logo de la Pastoral */
+    .pastoral-ribbon {
+      height: 6px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .pastoral-ribbon span:nth-child(1) { background: var(--pu-blue); }
+    .pastoral-ribbon span:nth-child(2) { background: var(--pu-cyan); }
+    .pastoral-ribbon span:nth-child(3) { background: var(--pu-coral); }
+    .pastoral-ribbon span:nth-child(4) { background: var(--pu-yellow); }
+
+    /* ==========================================================================
+       HEADER (Solo para el prototipo standalone; Wix usa su propio header)
+       ========================================================================== */
+    .site-header {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1.5px solid var(--pu-border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 74px;
+    }
+
+    .brand-logo {
+      height: 46px;
+      width: auto;
+      display: block;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .site-nav a {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--pu-ink);
+      padding: 8px 13px;
+      border-radius: 999px;
+      transition: background-color 0.18s, color 0.18s;
+    }
+
+    .site-nav a:hover {
+      background: var(--pu-paper);
+      color: var(--pu-blue);
+    }
+
+    .site-nav a.is-active {
+      background: var(--pu-ink);
+      color: var(--pu-white);
+    }
+
+    @media (max-width: 900px) {
+      .site-nav { display: none; }
+    }
+
+    /* ==========================================================================
+       HERO JOVEN — VENTANA DE LA PASTORAL + ADVIENTO
+       ========================================================================== */
+    .advent-hero {
+      padding: 52px 0 44px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero-grid > * {
+      min-width: 0;
+    }
+
+    .hero-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .ig-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--pu-ink);
+      background: var(--pu-white);
+      border: 1.5px solid var(--pu-ink);
+      padding: 6px 14px;
+      border-radius: 999px;
+      box-shadow: 3px 3px 0 var(--pu-yellow);
+    }
+
+    .hand-note {
+      font-family: var(--font-hand);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--pu-coral);
+      transform: rotate(-2deg);
+      display: inline-block;
+    }
+
+    .advent-hero h1 {
+      font-size: clamp(2.15rem, 4.8vw, 3.6rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+      overflow-wrap: break-word;
+    }
+
+    .highlight-word {
+      position: relative;
+      display: inline-block;
+      z-index: 1;
+    }
+
+    .highlight-word::after {
+      content: "";
+      position: absolute;
+      left: -3px;
+      right: -3px;
+      bottom: 4px;
+      height: 14px;
+      background: var(--pu-yellow);
+      border-radius: 4px;
+      z-index: -1;
+      opacity: 0.85;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--pu-ink-soft);
+      max-width: 54ch;
+      margin: 0 0 26px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Botones táctiles modernos */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      font-weight: 700;
+      padding: 13px 22px;
+      border-radius: 999px;
+      border: 2px solid var(--pu-ink);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid var(--pu-blue);
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background: var(--pu-blue);
+      border-color: var(--pu-ink);
+      color: var(--pu-white);
+      box-shadow: 4px 4px 0 var(--pu-ink);
+    }
+
+    .btn-primary:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0 var(--pu-ink);
+    }
+
+    .btn-primary:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--pu-ink);
+    }
+
+    .btn-secondary {
+      background: var(--pu-white);
+      color: var(--pu-ink);
+      box-shadow: 4px 4px 0 var(--pu-border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--pu-yellow-soft);
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0 var(--pu-ink);
+    }
+
+    .btn-coral {
+      background: var(--pu-coral);
+      color: var(--pu-white);
+      box-shadow: 4px 4px 0 var(--pu-ink);
+    }
+
+    .btn-coral:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0 var(--pu-ink);
+    }
+
+    .btn-sm {
+      font-size: 0.85rem;
+      padding: 9px 15px;
+      box-shadow: 3px 3px 0 var(--pu-ink);
+    }
+
+    /* ==========================================================================
+       TARJETA "LA VENTANA DE LA PASTORAL" (4 Colores del Logo = 4 Semanas)
+       ========================================================================== */
+    .pastoral-window-card {
+      background: var(--pu-white);
+      border: 2px solid var(--pu-ink);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: 8px 8px 0 var(--pu-ink);
+    }
+
+    .window-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .window-card-title {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--pu-ink);
+    }
+
+    .window-card-sub {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--pu-ink-soft);
+    }
+
+    /* Rejilla 2x2 que evoca directamente la cruz/ventana del logo */
+    .logo-window-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .week-pane {
+      position: relative;
+      border-radius: 14px;
+      padding: 14px 12px;
+      color: var(--pu-white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 4px;
+      border: 1.5px solid var(--pu-ink);
+      opacity: 0.55;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .week-pane.is-lit {
+      opacity: 1;
+    }
+
+    .week-pane[data-week="1"] { background: var(--pu-blue); }
+    .week-pane[data-week="2"] { background: var(--pu-cyan); }
+    .week-pane[data-week="3"] { background: var(--pu-coral); }
+    .week-pane[data-week="4"] { background: var(--pu-yellow); color: var(--pu-ink); }
+
+    .pane-flame {
+      width: 26px;
+      height: 26px;
+      display: grid;
+      place-items: center;
+    }
+
+    .pane-flame svg {
+      width: 24px;
+      height: 24px;
+      opacity: 0.28;
+      transition: opacity 0.25s ease;
+    }
+
+    .week-pane.is-lit .pane-flame svg {
+      opacity: 1;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .week-pane.is-lit .pane-flame svg {
+        animation: gentle-glow 2.4s ease-in-out infinite;
+      }
+      @keyframes gentle-glow {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+      }
+    }
+
+    .pane-week {
+      font-size: 0.72rem;
+      font-weight: 700;
+      opacity: 0.88;
+    }
+
+    .pane-name {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .wreath-status {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--pu-ink-soft);
+      text-align: center;
+      margin: 0;
+      padding-top: 4px;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .advent-hero {
+        padding: 36px 0 32px;
+      }
+    }
+
+    /* ==========================================================================
+       TIRA DE STORIES DE INSTAGRAM (ENGAGEMENT RÁPIDO WEB <-> IG)
+       ========================================================================== */
+    .ig-stories-section {
+      padding: 0 0 28px;
+    }
+
+    .stories-bar {
+      background: var(--pu-white);
+      border: 2px solid var(--pu-ink);
+      border-radius: var(--radius-lg);
+      padding: 16px 20px;
+      box-shadow: 5px 5px 0 rgba(18, 24, 38, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .stories-intro {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 190px;
+    }
+
+    .stories-intro strong {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--pu-ink);
+    }
+
+    .stories-intro span {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--pu-ink-soft);
+    }
+
+    .stories-rings {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .story-ring-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--pu-paper);
+      border: 1.5px solid var(--pu-border);
+      border-radius: 999px;
+      padding: 6px 14px 6px 6px;
+      color: var(--pu-ink);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+    }
+
+    .story-ring-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--pu-ink);
+      background: var(--pu-white);
+    }
+
+    .story-ring-btn:focus-visible {
+      outline: 3px solid var(--pu-blue);
+      outline-offset: 2px;
+    }
+
+    .ring-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      padding: 2.5px;
+      background: linear-gradient(135deg, var(--pu-blue), var(--pu-cyan), var(--pu-coral), var(--pu-yellow));
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .ring-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--pu-white);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--pu-ink);
+    }
+
+    /* Estudio rápido de Story dentro del modal */
+    .story-studio {
+      background: var(--pu-paper);
+      border: 1.5px dashed var(--pu-ink);
+      border-radius: 14px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .story-studio-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .story-studio-title {
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--pu-ink);
+    }
+
+    .story-theme-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .story-theme-btn {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1.5px solid var(--pu-border);
+      background: var(--pu-white);
+      color: var(--pu-ink);
+    }
+
+    .story-theme-btn[aria-pressed="true"] {
+      background: var(--pu-ink);
+      color: var(--pu-white);
+      border-color: var(--pu-ink);
+    }
+
+    .story-studio-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .story-campus-select {
+      font-family: var(--font-body);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 7px 11px;
+      border-radius: 999px;
+      border: 1.5px solid var(--pu-ink);
+      background: var(--pu-white);
+      color: var(--pu-ink);
+    }
+
+    /* Chips de 1 toque para el buzón de intenciones */
+    .quick-intentions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 14px;
+    }
+
+    .quick-chip {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1.5px solid var(--pu-border);
+      background: var(--pu-paper);
+      color: var(--pu-ink);
+      transition: background-color 0.15s, border-color 0.15s;
+    }
+
+    .quick-chip:hover {
+      border-color: var(--pu-ink);
+      background: var(--pu-yellow-soft);
+    }
+
+    /* ==========================================================================
+       BARRA DE PROGRESO Y FILTROS POR COLOR DE SEMANA
+       ========================================================================== */
+    .calendar-section {
+      padding: 12px 0 64px;
+    }
+
+    .toolbar-card {
+      background: var(--pu-white);
+      border: 2px solid var(--pu-ink);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      box-shadow: 5px 5px 0 rgba(18, 24, 38, 0.08);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1 1 250px;
+    }
+
+    .progress-text {
+      font-family: var(--font-display);
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--pu-ink);
+      white-space: nowrap;
+    }
+
+    .progress-track {
+      flex: 1;
+      max-width: 220px;
+      height: 12px;
+      background: var(--pu-paper);
+      border: 1.5px solid var(--pu-ink);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--pu-blue), var(--pu-cyan), var(--pu-coral), var(--pu-yellow));
+      transition: width 0.35s ease;
+    }
+
+    .toolbar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .week-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-chip {
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1.5px solid var(--pu-border);
+      background: var(--pu-white);
+      color: var(--pu-ink);
+      transition: background-color 0.16s, color 0.16s, border-color 0.16s, transform 0.16s;
+    }
+
+    .filter-chip:hover {
+      border-color: var(--pu-ink);
+      transform: translateY(-1px);
+    }
+
+    .filter-chip[aria-pressed="true"] {
+      background: var(--pu-ink);
+      color: var(--pu-white);
+      border-color: var(--pu-ink);
+    }
+
+    .filter-chip[data-filter="1"][aria-pressed="true"] { background: var(--pu-blue); border-color: var(--pu-ink); }
+    .filter-chip[data-filter="2"][aria-pressed="true"] { background: var(--pu-cyan); border-color: var(--pu-ink); }
+    .filter-chip[data-filter="3"][aria-pressed="true"] { background: var(--pu-coral); border-color: var(--pu-ink); }
+    .filter-chip[data-filter="4"][aria-pressed="true"] { background: var(--pu-yellow); color: var(--pu-ink); border-color: var(--pu-ink); }
+
+    .preview-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--pu-ink);
+      background: var(--pu-yellow-soft);
+      border: 1.5px solid var(--pu-ink);
+      padding: 6px 12px;
+      border-radius: 999px;
+      user-select: none;
+    }
+
+    .preview-toggle input {
+      accent-color: var(--pu-blue);
+      width: 15px;
+      height: 15px;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    /* ==========================================================================
+       REJILLA DE 24 CASILLAS (ESTILO VENTANA + STICKER PASTORAL)
+       ========================================================================== */
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    @media (max-width: 1040px) {
+      .calendar-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 680px) {
+      .calendar-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+    }
+
+    .day-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: left;
+      min-height: 172px;
+      padding: 16px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--pu-ink);
+      background: var(--pu-white);
+      color: var(--pu-ink);
+      box-shadow: 4px 4px 0 rgba(18, 24, 38, 0.1);
+      overflow: hidden;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+    }
+
+    /* Franja de color de la semana (colores del logo de Pastoral) */
+    .day-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 7px;
+      background: var(--week-color, var(--pu-blue));
+    }
+
+    .day-card[data-week="1"] { --week-color: var(--pu-blue); --week-tint: var(--pu-blue-soft); }
+    .day-card[data-week="2"] { --week-color: var(--pu-cyan); --week-tint: var(--pu-cyan-soft); }
+    .day-card[data-week="3"] { --week-color: var(--pu-coral); --week-tint: var(--pu-coral-soft); }
+    .day-card[data-week="4"] { --week-color: var(--pu-yellow); --week-tint: var(--pu-yellow-soft); }
+
+    .day-card:hover:not(.is-locked) {
+      transform: translate(-2px, -3px);
+      box-shadow: 6px 6px 0 var(--pu-ink);
+    }
+
+    .day-card:focus-visible {
+      outline: 3px solid var(--pu-blue);
+      outline-offset: 2px;
+    }
+
+    .day-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 6px;
+      width: 100%;
+      margin-top: 4px;
+    }
+
+    .day-number {
+      font-family: var(--font-display);
+      font-size: 2.15rem;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--pu-ink);
+    }
+
+    .day-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--week-tint);
+      color: var(--pu-ink);
+      border: 1px solid rgba(18, 24, 38, 0.12);
+    }
+
+    .day-word {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--pu-ink);
+      margin-top: 14px;
+    }
+
+    .day-sub {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--pu-ink-soft);
+      margin-top: 3px;
+    }
+
+    /* Estado: HOY */
+    .day-card.is-today {
+      background: var(--week-color);
+      color: var(--pu-white);
+      box-shadow: 6px 6px 0 var(--pu-ink);
+    }
+    .day-card.is-today[data-week="4"] {
+      color: var(--pu-ink);
+    }
+    .day-card.is-today .day-number,
+    .day-card.is-today .day-word,
+    .day-card.is-today .day-sub {
+      color: inherit;
+    }
+    .day-card.is-today .day-badge {
+      background: var(--pu-white);
+      color: var(--pu-ink);
+      border-color: var(--pu-ink);
+    }
+
+    /* Estado: REZADA */
+    .day-card.is-prayed:not(.is-today) {
+      background: var(--week-tint);
+    }
+    .day-card.is-prayed .day-badge {
+      background: var(--pu-ink);
+      color: var(--pu-white);
+    }
+
+    /* Estado: BLOQUEADA */
+    .day-card.is-locked {
+      background: #F1EDE4;
+      border-style: dashed;
+      border-color: #C7C0B2;
+      color: #7D786E;
+      box-shadow: none;
+    }
+    .day-card.is-locked::before {
+      opacity: 0.35;
+    }
+    .day-card.is-locked .day-number {
+      color: #A09A8E;
+    }
+    .day-card.is-locked .day-badge {
+      background: #E7E2D6;
+      color: #6B665C;
+      border-color: transparent;
+    }
+
+    /* ==========================================================================
+       SECCIÓN PASTORAL + INSTAGRAM (@pastoraluniversitariadc) + BUZÓN
+       ========================================================================== */
+    .community-section {
+      padding: 56px 0 72px;
+    }
+
+    .community-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .community-grid > * {
+      min-width: 0;
+    }
+
+    @media (max-width: 860px) {
+      .community-grid { grid-template-columns: 1fr; }
+    }
+
+    .ig-feature-card {
+      background: var(--pu-navy-deep);
+      color: var(--pu-white);
+      border: 2px solid var(--pu-ink);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      box-shadow: 8px 8px 0 var(--pu-cyan);
+    }
+
+    .ig-profile-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .ig-avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--pu-white);
+      padding: 6px;
+      border: 3px solid var(--pu-yellow);
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .ig-handle {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--pu-white);
+    }
+
+    .ig-bio {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .ig-feature-card h2 {
+      color: var(--pu-white);
+      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      margin-bottom: 12px;
+    }
+
+    .ig-feature-card p {
+      color: rgba(255, 255, 255, 0.88);
+      margin: 0 0 18px;
+      font-weight: 500;
+    }
+
+    .ig-steps-list {
+      list-style: none;
+      margin: 22px 0 0;
+      padding: 18px 0 0;
+      border-top: 1px dashed rgba(255, 255, 255, 0.22);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .ig-steps-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .ig-steps-list li span {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--pu-yellow);
+      color: var(--pu-ink);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.82rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .ig-steps-list code {
+      font-family: var(--font-body);
+      font-weight: 700;
+      color: var(--pu-yellow);
+    }
+
+    .intention-card {
+      background: var(--pu-white);
+      border: 2px solid var(--pu-ink);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      box-shadow: 8px 8px 0 var(--pu-yellow);
+    }
+
+    .intention-card h3 {
+      font-size: 1.55rem;
+      margin-bottom: 8px;
+    }
+
+    .intention-card > p {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--pu-ink-soft);
+      margin: 0 0 20px;
+    }
+
+    .form-field {
+      margin-bottom: 14px;
+    }
+
+    .form-field label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--pu-ink);
+      margin-bottom: 6px;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--pu-ink);
+      background: var(--pu-paper);
+      border: 1.5px solid var(--pu-ink);
+      border-radius: var(--radius-sm);
+      padding: 11px 13px;
+    }
+
+    .form-field input:focus-visible,
+    .form-field select:focus-visible,
+    .form-field textarea:focus-visible {
+      outline: 3px solid var(--pu-cyan);
+      outline-offset: 1px;
+      background: var(--pu-white);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    @media (max-width: 520px) {
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    .form-feedback {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--pu-cyan-soft);
+      border: 1.5px solid var(--pu-cyan);
+      color: var(--pu-ink);
+      font-size: 0.9rem;
+      font-weight: 700;
+      display: none;
+    }
+
+    .form-feedback.is-visible { display: block; }
+
+    /* ==========================================================================
+       MODAL NATIVO <dialog> (modern-web-guidance compliant)
+       ========================================================================== */
+    dialog.prayer-dialog {
+      width: min(600px, calc(100% - 24px));
+      max-height: min(90vh, 780px);
+      padding: 0;
+      border: 2px solid var(--pu-ink);
+      border-radius: var(--radius-lg);
+      background: var(--pu-white);
+      color: var(--pu-ink);
+      box-shadow: var(--shadow-dialog);
+      opacity: 0;
+      transition-property: opacity, transform, display, overlay;
+      transition-duration: 0.26s;
+      transition-timing-function: ease-out;
+      transition-behavior: allow-discrete;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      dialog.prayer-dialog {
+        transform: translateY(14px) scale(0.96);
+      }
+    }
+
+    dialog.prayer-dialog:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog.prayer-dialog::backdrop {
+      background-color: rgba(11, 27, 59, 0);
+      overflow: hidden;
+      overscroll-behavior: contain;
+      transition-property: background-color, display, overlay;
+      transition-duration: 0.26s;
+      transition-timing-function: ease-out;
+      transition-behavior: allow-discrete;
+    }
+
+    :is(dialog.prayer-dialog[open]):where(:not([data-closing])) {
+      display: flex;
+      flex-direction: column;
+      opacity: 1;
+
+      @starting-style { opacity: 0; }
+
+      @media (prefers-reduced-motion: no-preference) {
+        transform: translateY(0) scale(1);
+        @starting-style { transform: translateY(14px) scale(0.96); }
+      }
+
+      &::backdrop {
+        background-color: rgba(11, 27, 59, 0.58);
+        backdrop-filter: blur(4px);
+        @starting-style { background-color: rgba(11, 27, 59, 0); }
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      dialog.prayer-dialog,
+      dialog.prayer-dialog::backdrop {
+        transition-duration: 0.1s;
+      }
+    }
+
+    .dialog-header {
+      background: var(--dialog-accent, var(--pu-blue));
+      color: var(--dialog-fg, var(--pu-white));
+      padding: 24px 24px 20px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      border-bottom: 2px solid var(--pu-ink);
+    }
+
+    .dialog-meta {
+      font-size: 0.84rem;
+      font-weight: 700;
+      opacity: 0.92;
+      margin-bottom: 4px;
+    }
+
+    .dialog-header h1 {
+      color: inherit;
+      font-size: clamp(1.7rem, 3.6vw, 2.3rem);
+      font-weight: 800;
+    }
+
+    .dialog-close {
+      background: var(--pu-white);
+      border: 2px solid var(--pu-ink);
+      color: var(--pu-ink);
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      font-size: 1.3rem;
+      font-weight: 800;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .dialog-close:hover {
+      background: var(--pu-yellow);
+    }
+
+    .dialog-body {
+      padding: 22px 24px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .verse-block {
+      margin: 0;
+      padding: 14px 16px;
+      background: var(--pu-paper);
+      border: 1.5px solid var(--pu-border);
+      border-left: 5px solid var(--dialog-accent, var(--pu-blue));
+      border-radius: 12px;
+    }
+
+    .verse-block p {
+      margin: 0 0 6px;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--pu-ink);
+    }
+
+    .verse-block cite {
+      font-style: normal;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--pu-ink-soft);
+    }
+
+    .prayer-block h2 {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--pu-blue);
+      margin-bottom: 6px;
+    }
+
+    .prayer-block p {
+      margin: 0;
+      font-size: 1.03rem;
+      font-weight: 600;
+      color: var(--pu-ink);
+    }
+
+    .question-box {
+      background: var(--pu-yellow-soft);
+      border: 1.5px solid var(--pu-ink);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .question-box strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--pu-ink);
+      margin-bottom: 4px;
+    }
+
+    .question-box p {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--pu-ink);
+    }
+
+    .dialog-footer {
+      padding: 16px 24px 20px;
+      border-top: 1.5px solid var(--pu-border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--pu-paper);
+    }
+
+    .dialog-actions-left,
+    .dialog-actions-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-prayed-active {
+      background: var(--pu-ink);
+      color: var(--pu-white);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--pu-ink);
+      color: var(--pu-white);
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: 2px solid var(--pu-yellow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.24s ease, transform 0.24s ease;
+      z-index: 90;
+      text-align: center;
+      max-width: calc(100% - 32px);
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ==========================================================================
+       FOOTER (Solo en el prototipo standalone; Wix usa su propio footer)
+       ========================================================================== */
+    .site-footer {
+      background: var(--pu-ink);
+      color: rgba(255, 255, 255, 0.85);
+      padding: 40px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    @media (max-width: 760px) {
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+
+    .footer-logo {
+      height: 42px;
+      width: auto;
+      margin-bottom: 10px;
+      filter: brightness(0) invert(1);
+    }
+
+    .site-footer h4 {
+      color: var(--pu-yellow);
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    .footer-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.92rem;
+    }
+
+    .footer-list a:hover { color: var(--pu-yellow); }
+
+    .footer-bottom {
+      padding-top: 18px;
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.65);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Franja con los 4 colores oficiales del logo de la Pastoral -->
+  <div class="pastoral-ribbon" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- CABECERA (En Wix la aporta automáticamente la plantilla de pastoraluniversitaria.es) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="https://www.pastoraluniversitaria.es/" aria-label="Pastoral Universitaria - Diócesis de Cartagena">
+        <img class="brand-logo" src="https://static.wixstatic.com/media/f4cf93_77c20e6b156e49d9a7b975577b635eaf~mv2.png/v1/fill/w_300,h_169,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f4cf93_77c20e6b156e49d9a7b975577b635eaf~mv2.png" alt="Logo Pastoral Universitaria Diócesis de Cartagena">
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="https://www.pastoraluniversitaria.es/">Home</a>
+        <a href="https://www.pastoraluniversitaria.es/formacion">Formación</a>
+        <a href="https://www.pastoraluniversitaria.es/noticias">Noticias</a>
+        <a href="https://www.pastoraluniversitaria.es/elatrio">El Atrio</a>
+        <a href="https://www.pastoraluniversitaria.es/eventos">Agenda</a>
+        <a href="#calendario" class="is-active" aria-current="page">Adviento 2026</a>
+        <a href="https://www.pastoraluniversitaria.es/contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="advent-hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill-row">
+            <a class="ig-pill" href="https://www.instagram.com/pastoraluniversitariadc/" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              @pastoraluniversitariadc
+            </a>
+            <span class="hand-note">¡1 minuto de pausa entre clases!</span>
+          </div>
+
+          <h1>24 ventanas, <span class="highlight-word">24 palabras</span> para preparar tu corazón</h1>
+          <p class="hero-lead">
+            Este Adviento no te traemos una lista de tareas: te invitamos a <strong>rezar en comunidad</strong>.
+            Abre la ventana de hoy, guarda tu palabra del día y compártela en Stories con toda la Pastoral.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="openTodayBtn">Abrir la ventana de hoy</button>
+            <a href="#intenciones" class="btn btn-secondary">Deja tu intención de oración</a>
+          </div>
+        </div>
+
+        <!-- La Ventana-Cruz de la Pastoral = Las 4 Semanas de Adviento -->
+        <aside class="pastoral-window-card" aria-label="Las 4 semanas de Adviento en los colores de la Pastoral">
+          <div class="window-card-head">
+            <span class="window-card-title">Corona de Adviento</span>
+            <span class="window-card-sub">4 colores, 4 semanas</span>
+          </div>
+
+          <div class="logo-window-grid" id="candlesRow">
+            <div class="week-pane" data-week="1">
+              <div class="pane-flame" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C9.5 6.2 7 9.3 7 13a5 5 0 0 0 10 0c0-3.7-2.5-6.8-5-11zm0 14a2 2 0 0 1-2-2c0-1.2.8-2.4 2-4 1.2 1.6 2 2.8 2 4a2 2 0 0 1-2 2z"/></svg>
+              </div>
+              <span class="pane-week">Semana 1</span>
+              <span class="pane-name">Esperanza</span>
+            </div>
+            <div class="week-pane" data-week="2">
+              <div class="pane-flame" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C9.5 6.2 7 9.3 7 13a5 5 0 0 0 10 0c0-3.7-2.5-6.8-5-11zm0 14a2 2 0 0 1-2-2c0-1.2.8-2.4 2-4 1.2 1.6 2 2.8 2 4a2 2 0 0 1-2 2z"/></svg>
+              </div>
+              <span class="pane-week">Semana 2</span>
+              <span class="pane-name">Paz</span>
+            </div>
+            <div class="week-pane" data-week="3">
+              <div class="pane-flame" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C9.5 6.2 7 9.3 7 13a5 5 0 0 0 10 0c0-3.7-2.5-6.8-5-11zm0 14a2 2 0 0 1-2-2c0-1.2.8-2.4 2-4 1.2 1.6 2 2.8 2 4a2 2 0 0 1-2 2z"/></svg>
+              </div>
+              <span class="pane-week">Semana 3</span>
+              <span class="pane-name">Alegría</span>
+            </div>
+            <div class="week-pane" data-week="4">
+              <div class="pane-flame" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C9.5 6.2 7 9.3 7 13a5 5 0 0 0 10 0c0-3.7-2.5-6.8-5-11zm0 14a2 2 0 0 1-2-2c0-1.2.8-2.4 2-4 1.2 1.6 2 2.8 2 4a2 2 0 0 1-2 2z"/></svg>
+              </div>
+              <span class="pane-week">Semana 4</span>
+              <span class="pane-name">Amor</span>
+            </div>
+          </div>
+
+          <p class="wreath-status" id="wreathStatus">Preparando el camino hacia el 24 de diciembre.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TIRA DE STORIES DE INSTAGRAM (LOOP WEB <-> @pastoraluniversitariadc) -->
+    <section class="ig-stories-section" aria-label="Acciones rápidas para Instagram">
+      <div class="container">
+        <div class="stories-bar">
+          <div class="stories-intro">
+            <strong>Hoy en @pastoraluniversitariadc</strong>
+            <span>Toca una burbuja para compartir o participar en Stories</span>
+          </div>
+          <div class="stories-rings">
+            <button type="button" class="story-ring-btn" id="ringTodayBtn">
+              <span class="ring-circle"><span class="ring-inner">HOY</span></span>
+              <span>Palabra del día</span>
+            </button>
+            <button type="button" class="story-ring-btn" id="ringStreakBtn">
+              <span class="ring-circle"><span class="ring-inner" id="ringStreakCount">0/24</span></span>
+              <span>Subir mi racha a IG</span>
+            </button>
+            <a class="story-ring-btn" href="#intenciones">
+              <span class="ring-circle"><span class="ring-inner">?</span></span>
+              <span>Pregunta Stories</span>
+            </a>
+            <a class="story-ring-btn" href="https://www.instagram.com/pastoraluniversitariadc/" target="_blank" rel="noopener noreferrer">
+              <span class="ring-circle"><span class="ring-inner">IG</span></span>
+              <span>Ver perfil oficial</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALENDARIO INTERACTIVO DE 24 VENTANAS -->
+    <section class="calendar-section" id="calendario" aria-labelledby="calendarHeading">
+      <div class="container">
+        <div class="toolbar-card">
+          <div class="progress-wrap">
+            <span class="progress-text" id="progressLabel">0 de 24 rezadas</span>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="shareStreakBtn" title="Genera una tarjeta 9:16 con tu progreso de Adviento para subir a Stories">
+              Compartir racha en IG
+            </button>
+          </div>
+
+          <div class="toolbar-controls">
+            <div class="week-filter" role="group" aria-label="Filtrar por semana de Adviento">
+              <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">Todas (24)</button>
+              <button type="button" class="filter-chip" data-filter="1" aria-pressed="false">Esperanza</button>
+              <button type="button" class="filter-chip" data-filter="2" aria-pressed="false">Paz</button>
+              <button type="button" class="filter-chip" data-filter="3" aria-pressed="false">Alegría</button>
+              <button type="button" class="filter-chip" data-filter="4" aria-pressed="false">Amor</button>
+            </div>
+
+            <label class="preview-toggle" id="previewToggleWrap" title="Activa este modo para probar y revisar las 24 ventanas antes de su fecha">
+              <input type="checkbox" id="previewModeToggle">
+              <span>Vista previa (Equipo)</span>
+            </label>
+          </div>
+        </div>
+
+        <h2 id="calendarHeading" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Ventanas del Calendario de Adviento</h2>
+        <div class="calendar-grid" id="calendarGrid"></div>
+      </div>
+    </section>
+
+    <!-- COMUNIDAD: INSTAGRAM + VIDA DE LA PASTORAL + BUZÓN DE INTENCIONES -->
+    <section class="community-section" id="intenciones" aria-labelledby="communityHeading">
+      <div class="container community-grid">
+        <div class="ig-feature-card">
+          <div class="ig-profile-row">
+            <img class="ig-avatar" src="https://static.wixstatic.com/media/f4cf93_e4f0ee442e7b43349ae6c1088bac3592%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/f4cf93_e4f0ee442e7b43349ae6c1088bac3592%7Emv2.png" alt="Avatar Pastoral Universitaria DC">
+            <div>
+              <div class="ig-handle">@pastoraluniversitariadc</div>
+              <div class="ig-bio">Pastoral Universitaria · Diócesis de Cartagena</div>
+            </div>
+          </div>
+
+          <h2 id="communityHeading">Lo vivimos en la web, en Instagram y en el campus</h2>
+          <p>
+            Cada mañana lanzamos en Stories la pregunta del día para recoger por qué te vendría bien rezar este Adviento.
+            Además, dentro de cada ventana puedes <strong>descargar tu tarjeta vertical (9:16)</strong> lista para subir a tus Stories y mencionarnos.
+          </p>
+
+          <a class="btn btn-coral btn-sm" href="https://www.instagram.com/pastoraluniversitariadc/" target="_blank" rel="noopener noreferrer">
+            Participar en Instagram Stories
+          </a>
+
+          <ol class="ig-steps-list" aria-label="Cómo participar en Instagram">
+            <li><span>1</span><div>Abre tu ventana del día y elige tu estilo de Story (Color, Papel o Noche).</div></li>
+            <li><span>2</span><div>Pulsa <strong>Compartir en Stories</strong> y pega la mención <code>@pastoraluniversitariadc</code>.</div></li>
+            <li><span>3</span><div>Responde a la pregunta diaria en nuestras Stories o en el buzón de al lado.</div></li>
+          </ol>
+        </div>
+
+        <div class="intention-card">
+          <span class="hand-note" style="color:var(--pu-blue);margin-bottom:4px;">Inspira nuestras próximas Stories</span>
+          <h3>¿Por qué quieres que recemos este Adviento?</h3>
+          <p>Elige un tema rápido o escribe tu petición (anónima si prefieres). Recogeremos las más repetidas en las Stories de <strong>@pastoraluniversitariadc</strong> y en nuestra oración de Adviento.</p>
+          <div class="quick-intentions" aria-label="Temas rápidos de oración">
+            <button type="button" class="quick-chip" data-preset="Por calma y confianza en los exámenes de diciembre.">Calma en exámenes</button>
+            <button type="button" class="quick-chip" data-preset="Por mi familia y el ambiente en casa esta Navidad.">Mi familia</button>
+            <button type="button" class="quick-chip" data-preset="Por luz para discernir mi vocación y mi futuro.">Vocación y futuro</button>
+            <button type="button" class="quick-chip" data-preset="Por un amigo que está pasando un momento difícil.">Por un amigo</button>
+            <button type="button" class="quick-chip" data-preset="Para dar gracias por todo lo bueno de este curso.">Dar gracias</button>
+          </div>
+          <form id="intentionForm">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="intName">Nombre (opcional)</label>
+                <input type="text" id="intName" name="name" placeholder="Anónimo">
+              </div>
+              <div class="form-field">
+                <label for="intUni">Tu universidad</label>
+                <select id="intUni" name="university">
+                  <option value="UMU">UMU</option>
+                  <option value="UPCT">UPCT</option>
+                  <option value="UCAM">UCAM</option>
+                  <option value="Otra">Otra / Antiguo alumno</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="intText">Tu intención de oración</label>
+              <textarea id="intText" name="intention" rows="4" required placeholder="Ej. Por calma en los exámenes de diciembre, por mi familia, por discernir mi vocación..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Enviar al buzón de oración</button>
+            <div class="form-feedback" id="intentionFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (En Wix lo aporta automáticamente la plantilla de pastoraluniversitaria.es) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img class="footer-logo" src="https://static.wixstatic.com/media/f4cf93_b2d031b5c8444822873ad38f89042584~mv2.png/v1/fill/w_300,h_91,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f4cf93_b2d031b5c8444822873ad38f89042584~mv2.png" alt="Pastoral Universitaria Diócesis de Cartagena">
+          <p style="margin:0;max-width:38ch;font-size:0.9rem;">
+            Acompañando la fe, el pensamiento y la comunidad en la UMU, UPCT y UCAM.
+          </p>
+        </div>
+        <div>
+          <h4>Dónde estamos</h4>
+          <ul class="footer-list">
+            <li>Plaza Cardenal Belluga s/n, 30001 MURCIA</li>
+            <li><a href="tel:+34868884870">+34 868 884 870</a></li>
+            <li><a href="mailto:info@pastoraluniversitaria.es">info@pastoraluniversitaria.es</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Redes</h4>
+          <ul class="footer-list">
+            <li><a href="https://www.instagram.com/pastoraluniversitariadc/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.youtube.com/@PastoralUniversitariaDC" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="https://www.tiktok.com/@pensarcatolico" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            <li><a href="https://www.facebook.com/PastoralUniversitariaDC" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Pastoral Universitaria Diócesis de Cartagena 2026</span>
+        <span>Landing Adviento 2026 · Estética Pastoral + Instagram</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL NATIVO <dialog> DE ORACIÓN DEL DÍA -->
+  <dialog id="dayDialog" class="prayer-dialog" closedby="any" aria-labelledby="dialogTitle">
+    <div class="dialog-header" id="dialogHeader">
+      <div>
+        <div class="dialog-meta" id="dialogMeta">Semana 1 · 1 de diciembre</div>
+        <h1 id="dialogTitle">Vigilia</h1>
+      </div>
+      <button type="button" class="dialog-close" id="dialogCloseBtn" aria-label="Cerrar oración" autofocus>&times;</button>
+    </div>
+
+    <div class="dialog-body">
+      <blockquote class="verse-block" id="dialogVerseBlock">
+        <p id="dialogVerse">«Estad en vela, porque no sabéis qué día vendrá vuestro Señor.»</p>
+        <cite id="dialogRef">Mateo 24, 42</cite>
+      </blockquote>
+
+      <div class="prayer-block">
+        <h2>Oración de hoy</h2>
+        <p id="dialogPrayer"></p>
+      </div>
+
+      <div class="question-box">
+        <strong>Para tu corazón hoy</strong>
+        <p id="dialogQuestion"></p>
+      </div>
+
+      <div class="story-studio" aria-label="Personalizar tarjeta para Instagram Stories">
+        <div class="story-studio-top">
+          <span class="story-studio-title">Sube esta palabra a tus Stories (9:16)</span>
+          <div class="story-theme-pills" role="group" aria-label="Estilo de la tarjeta Story">
+            <button type="button" class="story-theme-btn" data-story-theme="week" aria-pressed="true">Color semana</button>
+            <button type="button" class="story-theme-btn" data-story-theme="paper" aria-pressed="false">Papel crema</button>
+            <button type="button" class="story-theme-btn" data-story-theme="night" aria-pressed="false">Noche</button>
+          </div>
+        </div>
+        <div class="story-studio-row">
+          <select class="story-campus-select" id="storyCampusSelect" aria-label="Etiqueta de campus en la Story">
+            <option value="">Sin etiqueta de campus</option>
+            <option value="UMU">Campus UMU</option>
+            <option value="UPCT">Campus UPCT</option>
+            <option value="UCAM">Campus UCAM</option>
+            <option value="Diócesis de Cartagena">Diócesis de Cartagena</option>
+          </select>
+          <button type="button" class="btn btn-coral btn-sm" id="downloadStoryBtn">Compartir en Stories</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="copyShareBtn">Copiar texto + @</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="dialog-footer">
+      <div class="dialog-actions-left">
+        <button type="button" class="btn btn-primary btn-sm" id="togglePrayedBtn">Marcar como rezada</button>
+      </div>
+      <div class="dialog-actions-right">
+        <button type="button" class="btn btn-secondary btn-sm" id="prevDayBtn" aria-label="Día anterior">←</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="nextDayBtn" aria-label="Día siguiente">→</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* ==========================================================================
+       CONFIGURACIÓN RÁPIDA PARA EL EQUIPO
+       ========================================================================== */
+    const SHOW_PREVIEW_TOGGLE = true;
+    const STORAGE_KEY_PRAYED = 'pu_adviento_2026_prayed';
+    const STORAGE_KEY_INTENTIONS = 'pu_adviento_2026_intentions';
+
+    const WEEK_PALETTE = {
+      1: { bg: '#004B9B', fg: '#FFFFFF', soft: '#E8F1FC', name: 'Esperanza' },
+      2: { bg: '#00A9CE', fg: '#FFFFFF', soft: '#E5F8FC', name: 'Paz' },
+      3: { bg: '#F03A47', fg: '#FFFFFF', soft: '#FEECEF', name: 'Alegría' },
+      4: { bg: '#F7BE00', fg: '#121826', soft: '#FFF8DC', name: 'Amor' }
+    };
+
+    /* ==========================================================================
+       24 DÍAS DE ADVIENTO 2026 (Editables por el equipo de Pastoral)
+       ========================================================================== */
+    const DAYS_DATA = [
+      // SEMANA 1: ESPERANZA (Azul Pastoral)
+      {
+        day: 1, week: 1, word: 'Vigilia',
+        verse: '«Estad en vela, porque no sabéis qué día vendrá vuestro Señor.»', ref: 'Mateo 24, 42',
+        prayer: 'Señor, al empezar este Adviento entre apuntes, clases y pantallas, despierta mi corazón. No dejes que pase diciembre en piloto automático; enséñame a mirar con atención dónde estás llamando hoy a mi puerta.',
+        question: '¿Qué ruido o prisa te impide hoy escuchar a Dios durante cinco minutos?'
+      },
+      {
+        day: 2, week: 1, word: 'Silencio',
+        verse: '«En la calma y la confianza estará vuestra fuerza.»', ref: 'Isaías 30, 15',
+        prayer: 'Jesús, vivo rodeado de notificaciones y urgencias. Regálame hoy un rato de silencio real, sin auriculares ni prisas, para recordar que mi valor no depende de lo que produzco, sino de que soy amado por Ti.',
+        question: '¿En qué momento concreto de hoy puedes regalarle a Dios 3 minutos de silencio?'
+      },
+      {
+        day: 3, week: 1, word: 'Esperanza',
+        verse: '«El Dios de la esperanza os colme de todo gozo y paz en vuestra fe.»', ref: 'Romanos 15, 13',
+        prayer: 'Padre, cuando el cansancio del trimestre pesa y el futuro parece incierto, renuévame por dentro. Que mi esperanza no sea ingenuidad, sino la certeza de que Tú caminas conmigo en cada paso.',
+        question: '¿En qué área de tu vida necesitas pedir hoy una esperanza nueva?'
+      },
+      {
+        day: 4, week: 1, word: 'Confianza',
+        verse: '«Encomienda tu camino al Señor, confía en Él, y Él actuará.»', ref: 'Salmo 37, 5',
+        prayer: 'Señor, muchas veces quiero tenerlo todo bajo control: notas, planes, relaciones. Hoy pongo mis miedos en tus manos y te pido la libertad interior de quien sabe que su vida está en buenas manos.',
+        question: '¿Qué preocupación concreta quieres soltar hoy en manos de Dios?'
+      },
+      {
+        day: 5, week: 1, word: 'Escucha',
+        verse: '«Habla, Señor, que tu siervo escucha.»', ref: '1 Samuel 3, 10',
+        prayer: 'Espíritu Santo, afina mi oído interior. Enséñame a escuchar tu Palabra en el Evangelio y también a escuchar de verdad a quienes se cruzan conmigo en la facultad, sin interrumpir y sin juzgar.',
+        question: '¿A quién te toca hoy escuchar con paciencia y cariño de verdad?'
+      },
+      {
+        day: 6, week: 1, word: 'Sencillez',
+        verse: '«Te doy gracias, Padre, porque has revelado estas cosas a la gente sencilla.»', ref: 'Mateo 11, 25',
+        prayer: 'Señor, líbrame de la necesidad de aparentar o de quedar siempre por encima. Haz mi corazón sencillo, transparente y agradecido, capaz de descubrir tu grandeza en lo pequeño de cada día.',
+        question: '¿Qué cosa sencilla de hoy merece un “gracias, Señor” sincero?'
+      },
+
+      // SEMANA 2: PAZ (Turquesa Campus)
+      {
+        day: 7, week: 2, word: 'Camino',
+        verse: '«Preparad el camino del Señor, allanad sus senderos.»', ref: 'Marcos 1, 3',
+        prayer: 'Dios fiel, el Adviento es un camino de vuelta hacia Ti. Muéstrame qué piedra o costumbre está estorbando en mi corazón para que pueda quitarla y dejar espacio libre a tu venida.',
+        question: '¿Qué pequeño hábito podrías cambiar esta semana para acercarte más a Dios?'
+      },
+      {
+        day: 8, week: 2, word: 'Inmaculada',
+        verse: '«He aquí la esclava del Señor; hágase en mí según tu palabra.»', ref: 'Lucas 1, 38',
+        prayer: 'María Inmaculada, Madre nuestra, tú dijiste “sí” sin tener todas las respuestas. Enséñame a fiarme de Dios como tú, con un corazón limpio, valiente y disponible para lo que Él sueña para mí.',
+        question: '¿Dónde te pide Dios hoy un “sí” generoso como el de María?'
+      },
+      {
+        day: 9, week: 2, word: 'Paz',
+        verse: '«La paz os dejo, mi paz os doy; no os la doy yo como la da el mundo.»', ref: 'Juan 14, 27',
+        prayer: 'Señor Jesús, calma la ansiedad que a veces me roba el sueño. Que tu paz habite en mi mente y me convierta en alguien que siembra serenidad en casa, en clase y en el grupo de amigos.',
+        question: '¿Puedes llevar hoy un gesto de paz a un ambiente tenso?'
+      },
+      {
+        day: 10, week: 2, word: 'Perdón',
+        verse: '«Perdonad, y seréis perdonados.»', ref: 'Lucas 6, 37',
+        prayer: 'Padre misericordioso, limpia mi corazón de rencores guardados y heridas que todavía duelen. Dame humildad para pedir perdón cuando fallo y valentía para perdonar a quien me ha herido.',
+        question: '¿Hay alguien a quien necesites perdonar hoy, aunque sea primero en tu oración?'
+      },
+      {
+        day: 11, week: 2, word: 'Paciencia',
+        verse: '«Tened paciencia y fortaleced vuestros corazones, porque la venida del Señor está cerca.»', ref: 'Santiago 5, 8',
+        prayer: 'Señor, vivimos en la cultura de lo inmediato y me cuesta esperar. Enséñame la paciencia que no se rinde, la que sabe esperar los tiempos de Dios y respetar el ritmo de los demás.',
+        question: '¿En qué situación te cuesta hoy ser paciente contigo mismo o con otros?'
+      },
+      {
+        day: 12, week: 2, word: 'Misericordia',
+        verse: '«Sed misericordiosos como vuestro Padre es misericordioso.»', ref: 'Lucas 6, 36',
+        prayer: 'Jesús, tú me miras siempre con compasión y nunca desde el reproche. Enséñame a mirar así a mis compañeros y a mi propia debilidad, descubriendo que tu abrazo es más grande que cualquier caída.',
+        question: '¿Cuándo fue la última vez que experimentaste el perdón de Dios en la confesión?'
+      },
+      {
+        day: 13, week: 2, word: 'Gaudete',
+        verse: '«Estad siempre alegres en el Señor; os lo repito, estad alegres. El Señor está cerca.»', ref: 'Filipenses 4, 4-5',
+        prayer: '¡Gracias, Señor, en este domingo de la alegría! Aunque no todo sea perfecto, tengo el mayor motivo para sonreír: Tú estás cerca. Que mi fe contagie una alegría limpia y auténtica a mi alrededor.',
+        question: '¿Qué motivo profundo de alegría quieres agradecerle hoy a Dios?'
+      },
+
+      // SEMANA 3: ALEGRÍA (Coral Pastoral)
+      {
+        day: 14, week: 3, word: 'Gratitud',
+        verse: '«Dad gracias en toda ocasión: esta es la voluntad de Dios en Cristo Jesús.»', ref: '1 Tesalonicenses 5, 18',
+        prayer: 'Padre bueno, a veces me fijo solo en lo que me falta. Hoy quiero detenerme a agradecerte mi vida, mi familia, mis estudios, mis amigos y la fe que me sostiene cada día.',
+        question: 'Nombra tres regalos concretos de este año por los que dar gracias ahora.'
+      },
+      {
+        day: 15, week: 3, word: 'Generosidad',
+        verse: '«Hay más dicha en dar que en recibir.»', ref: 'Hechos 20, 35',
+        prayer: 'Señor, tú te entregas sin medida en cada Eucaristía. Ensancha mi corazón para compartir mi tiempo, mis apuntes, mi escucha y mis bienes con quienes más lo necesitan esta Navidad.',
+        question: '¿Qué puedes compartir hoy con alguien que lo necesita más que tú?'
+      },
+      {
+        day: 16, week: 3, word: 'Amistad',
+        verse: '«Ya no os llamo siervos, a vosotros os llamo amigos.»', ref: 'Juan 15, 15',
+        prayer: 'Jesús, gracias por los amigos que me acercan a Ti y me sostienen en los días grises. Bendice a cada uno de ellos y hazme un amigo leal, presente y capaz de acompañar de verdad.',
+        question: '¿Por qué amigo concreto vas a rezar hoy y mandarle un mensaje de cariño?'
+      },
+      {
+        day: 17, week: 3, word: 'Vocación',
+        verse: '«No temas, que te he llamado por tu nombre; tú eres mío.»', ref: 'Isaías 43, 1',
+        prayer: 'Señor, en esta etapa universitaria en la que decido tanto sobre mi futuro, dame luz para descubrir para quién soy. Que mi carrera y mi vida entera sean una respuesta de amor a tu llamada.',
+        question: '¿Cómo puedes poner tus talentos y tu carrera al servicio de los demás?'
+      },
+      {
+        day: 18, week: 3, word: 'Servicio',
+        verse: '«El Hijo del hombre no ha venido a ser servido, sino a servir.»', ref: 'Marcos 10, 45',
+        prayer: 'Jesús, hazme atento a los pequeños detalles que nadie ve. Que no busque aplausos ni reconocimiento, sino la alegría silenciosa de hacer la vida más fácil a quienes conviven conmigo.',
+        question: '¿Qué pequeño servicio silencioso puedes hacer hoy en casa o en el campus?'
+      },
+      {
+        day: 19, week: 3, word: 'Ternura',
+        verse: '«Por la entrañable misericordia de nuestro Dios, nos visitará el sol que nace de lo alto.»', ref: 'Lucas 1, 78',
+        prayer: 'Dios de ternura, ablanda las durezas de mi carácter. Que mis palabras hoy construyan, animen y acaricien el alma de quien está cansado o solo.',
+        question: '¿Con quién necesitas hoy ser más amable y menos exigente?'
+      },
+      {
+        day: 20, week: 3, word: 'Presencia',
+        verse: '«Mirad que estoy a la puerta y llamo; si alguno oye mi voz y me abre, entraré.»', ref: 'Apocalipsis 3, 20',
+        prayer: 'Señor, tú no estás lejos ni en las nubes: estás aquí, ahora. Enséñame a vivir el presente con plenitud, reconociendo tu rostro en cada persona y en el Sagrario donde me esperas.',
+        question: '¿Puedes pasarte hoy unos minutos por una iglesia o capilla solo para estar con Él?'
+      },
+
+      // SEMANA 4: AMOR (Amarillo Sol Pastoral)
+      {
+        day: 21, week: 4, word: 'Luz',
+        verse: '«La luz brilla en la tiniebla, y la tiniebla no la recibió.»', ref: 'Juan 1, 5',
+        prayer: 'Cristo, Luz del mundo, entra en mis noches y en mis dudas. Haz que tu luz brille a través de mi vida para que, quienes buscan sentido en la universidad, puedan descubrir tu rostro.',
+        question: '¿Qué rincón oscuro de tu vida quieres abrir hoy a la luz de Cristo?'
+      },
+      {
+        day: 22, week: 4, word: 'Humildad',
+        verse: '«Proclama mi alma la grandeza del Señor... porque ha mirado la humildad de su esclava.»', ref: 'Lucas 1, 46-48',
+        prayer: 'Señor, tú elegiste nacer en un pesebre, sin lujos ni protagonismos. Líbrame del orgullo y enséñame a caminar con verdad, sabiendo que todo lo bueno que hay en mí viene de Ti.',
+        question: '¿Dónde te invita Dios hoy a bajar el ego y elegir la humildad?'
+      },
+      {
+        day: 23, week: 4, word: 'Hogar',
+        verse: '«Y la Palabra se hizo carne y acampó entre nosotros.»', ref: 'Juan 1, 14',
+        prayer: 'Jesús, a las puertas de la Navidad, bendice mi hogar y mi familia, con sus alegrías y sus fragilidades. Haz de mi corazón un belén acogedor donde Tú siempre encuentres posada.',
+        question: '¿Cómo puedes cuidar especialmente el ambiente de tu familia estos días?'
+      },
+      {
+        day: 24, week: 4, word: 'Emmanuel',
+        verse: '«Le pondrán por nombre Emmanuel, que significa “Dios con nosotros”.»', ref: 'Mateo 1, 23',
+        prayer: '¡Ven, Señor Jesús! Esta Nochebuena te abro las puertas de mi corazón tal y como está. Quédate conmigo, con mi familia y con toda la Pastoral Universitaria. Gracias por hacerte Niño para salvarnos. ¡Feliz Navidad!',
+        question: 'Antes de la cena de esta noche, regálale a Jesús tu propio “bienvenido a mi vida”.'
+      }
+    ];
+
+    /* ==========================================================================
+       ESTADO Y RENDERIZADO
+       ========================================================================== */
+    const gridEl = document.getElementById('calendarGrid');
+    const dialogEl = document.getElementById('dayDialog');
+    const previewToggle = document.getElementById('previewModeToggle');
+    const previewWrap = document.getElementById('previewToggleWrap');
+    const openTodayBtn = document.getElementById('openTodayBtn');
+    const progressLabel = document.getElementById('progressLabel');
+    const progressFill = document.getElementById('progressFill');
+    const wreathStatus = document.getElementById('wreathStatus');
+    const toastEl = document.getElementById('toast');
+
+    if (!SHOW_PREVIEW_TOGGLE) previewWrap.style.display = 'none';
+
+    let currentFilter = 'all';
+    let activeDayNum = 1;
+    let activeStoryTheme = 'week';
+    let toastTimer = null;
+
+    function loadPrayedSet() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_PRAYED);
+        return new Set(raw ? JSON.parse(raw) : []);
+      } catch { return new Set(); }
+    }
+
+    function savePrayedSet(set) {
+      try { localStorage.setItem(STORAGE_KEY_PRAYED, JSON.stringify([...set])); } catch {}
+    }
+
+    const prayedDays = loadPrayedSet();
+
+    function getRealUnlockedDay() {
+      const now = new Date();
+      const month = now.getMonth();
+      const date = now.getDate();
+      if (month === 11) return Math.min(date, 24);
+      if (month < 10) return 24;
+      return 0;
+    }
+
+    function isPreviewMode() {
+      return SHOW_PREVIEW_TOGGLE && previewToggle.checked;
+    }
+
+    function getUnlockedMaxDay() {
+      return isPreviewMode() ? 24 : getRealUnlockedDay();
+    }
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('is-visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('is-visible'), 3200);
+    }
+
+    function updateWreathAndProgress() {
+      const unlockedMax = getUnlockedMaxDay();
+      const count = prayedDays.size;
+      progressLabel.textContent = `${count} de 24 rezadas`;
+      progressFill.style.width = `${Math.round((count / 24) * 100)}%`;
+      const ringStreakCount = document.getElementById('ringStreakCount');
+      if (ringStreakCount) ringStreakCount.textContent = `${count}/24`;
+
+      let litWeeks = 1;
+      if (unlockedMax >= 7) litWeeks = 2;
+      if (unlockedMax >= 14) litWeeks = 3;
+      if (unlockedMax >= 21) litWeeks = 4;
+
+      document.querySelectorAll('#candlesRow .week-pane').forEach((el) => {
+        el.classList.toggle('is-lit', Number(el.dataset.week) <= litWeeks);
+      });
+
+      if (isPreviewMode()) {
+        wreathStatus.textContent = 'Vista previa activa: las 24 ventanas están abiertas para revisión.';
+      } else if (unlockedMax === 0) {
+        wreathStatus.textContent = 'El 1 de diciembre se abre la primera ventana de Adviento.';
+      } else if (unlockedMax < 24) {
+        wreathStatus.textContent = `Hoy es ${unlockedMax} de diciembre · Semana de ${WEEK_PALETTE[litWeeks].name}.`;
+      } else {
+        wreathStatus.textContent = '¡Las 24 ventanas están abiertas! ¡Feliz Navidad!';
+      }
+    }
+
+    function renderCalendar() {
+      const unlockedMax = getUnlockedMaxDay();
+      const realToday = getRealUnlockedDay();
+      gridEl.innerHTML = '';
+
+      const filtered = DAYS_DATA.filter((item) => currentFilter === 'all' || String(item.week) === currentFilter);
+
+      filtered.forEach((item) => {
+        const isUnlocked = item.day <= unlockedMax;
+        const isToday = !isPreviewMode() && item.day === realToday && realToday >= 1 && realToday <= 24;
+        const isPrayed = prayedDays.has(item.day);
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'day-card';
+        btn.dataset.week = String(item.week);
+        if (!isUnlocked) btn.classList.add('is-locked');
+        if (isToday) btn.classList.add('is-today');
+        else if (isPrayed && isUnlocked) btn.classList.add('is-prayed');
+
+        let badgeText = WEEK_PALETTE[item.week].name;
+        if (!isUnlocked) badgeText = `${item.day} dic`;
+        else if (isToday) badgeText = 'Hoy';
+        else if (isPrayed) badgeText = 'Rezada ✓';
+
+        btn.innerHTML = `
+          <div class="day-card-top">
+            <span class="day-number">${item.day}</span>
+            <span class="day-badge">${badgeText}</span>
+          </div>
+          <div>
+            <div class="day-word">${isUnlocked ? item.word : 'Ventana cerrada'}</div>
+            <div class="day-sub">${isUnlocked ? (isPrayed ? 'Volver a rezar' : 'Abrir ventana') : `Abre el ${item.day} de dic`}</div>
+          </div>
+        `;
+
+        btn.setAttribute(
+          'aria-label',
+          isUnlocked
+            ? `Día ${item.day} de diciembre: ${item.word}. ${isPrayed ? 'Ya rezada.' : 'Abrir oración.'}`
+            : `Día ${item.day} de diciembre, se abre el ${item.day} de diciembre.`
+        );
+
+        btn.addEventListener('click', () => {
+          if (!isUnlocked) {
+            showToast(`Esta ventana se abre el ${item.day} de diciembre.`);
+            return;
+          }
+          openDayDialog(item.day);
+        });
+
+        gridEl.appendChild(btn);
+      });
+
+      updateWreathAndProgress();
+    }
+
+    /* ==========================================================================
+       MODAL <dialog> CON TRANSICIÓN TOP-LAYER + FALLBACKS
+       ========================================================================== */
+    let supportsDisplayTransition;
+    function canTransitionDisplay() {
+      if (supportsDisplayTransition !== undefined) return supportsDisplayTransition;
+      if (!window.CSS?.supports?.('transition-behavior', 'allow-discrete') || !document.body) return false;
+      const probe = document.createElement('div');
+      probe.style.cssText = 'transition: display 1s allow-discrete !important; display: block;';
+      document.body.appendChild(probe);
+      getComputedStyle(probe).display;
+      probe.style.display = 'none';
+      supportsDisplayTransition = getComputedStyle(probe).display === 'block';
+      probe.remove();
+      return supportsDisplayTransition;
+    }
+
+    function supportsTopLayerExit() {
+      return window.CSS?.supports?.('overlay', 'auto') && canTransitionDisplay();
+    }
+
+    async function closeTopLayer(element) {
+      if (!element.open) return;
+      if (!supportsTopLayerExit()) {
+        element.setAttribute('data-closing', '');
+        const animations = element.getAnimations({ subtree: true });
+        if (animations.length > 0) {
+          await Promise.race([
+            Promise.allSettled(animations.map((a) => a.finished)),
+            new Promise((r) => setTimeout(r, 600))
+          ]);
+        }
+        if (!element.hasAttribute('data-closing')) return;
+        element.removeAttribute('data-closing');
+      }
+      element.close();
+    }
+
+    dialogEl.addEventListener('cancel', (event) => {
+      if (!supportsTopLayerExit()) {
+        event.preventDefault();
+        closeTopLayer(dialogEl);
+      }
+    });
+
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      const outside = (e, dialog) => {
+        const r = dialog.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      let pressedOutside = false;
+      dialogEl.addEventListener('pointerdown', (e) => { pressedOutside = outside(e, dialogEl); });
+      dialogEl.addEventListener('pointerup', (e) => { if (pressedOutside && outside(e, dialogEl)) closeTopLayer(dialogEl); });
+    }
+
+    function populateDialog(dayNum) {
+      const item = DAYS_DATA.find((d) => d.day === dayNum);
+      if (!item) return;
+      activeDayNum = dayNum;
+
+      const theme = WEEK_PALETTE[item.week];
+      dialogEl.style.setProperty('--dialog-accent', theme.bg);
+      dialogEl.style.setProperty('--dialog-fg', theme.fg);
+
+      document.getElementById('dialogMeta').textContent = `Semana ${item.week} (${theme.name}) · ${item.day} de diciembre`;
+      document.getElementById('dialogTitle').textContent = item.word;
+      document.getElementById('dialogVerse').textContent = item.verse;
+      document.getElementById('dialogRef').textContent = item.ref;
+      document.getElementById('dialogPrayer').textContent = item.prayer;
+      document.getElementById('dialogQuestion').textContent = item.question;
+
+      const toggleBtn = document.getElementById('togglePrayedBtn');
+      const isPrayed = prayedDays.has(dayNum);
+      toggleBtn.textContent = isPrayed ? 'Rezada ✓' : 'Marcar como rezada';
+      toggleBtn.classList.toggle('btn-prayed-active', isPrayed);
+      toggleBtn.classList.toggle('btn-primary', !isPrayed);
+
+      const unlockedMax = getUnlockedMaxDay();
+      document.getElementById('prevDayBtn').disabled = dayNum <= 1;
+      document.getElementById('nextDayBtn').disabled = dayNum >= unlockedMax;
+    }
+
+    function openDayDialog(dayNum) {
+      populateDialog(dayNum);
+      if (!dialogEl.open) dialogEl.showModal();
+    }
+
+    /* ==========================================================================
+       GENERADOR DE TARJETA VERTICAL 9:16 PARA INSTAGRAM STORIES (CANVAS)
+       ========================================================================== */
+    function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight) {
+      const words = text.split(' ');
+      let line = '';
+      let currY = y;
+      for (const word of words) {
+        const testLine = line ? `${line} ${word}` : word;
+        if (ctx.measureText(testLine).width > maxWidth && line) {
+          ctx.fillText(line, x, currY);
+          line = word;
+          currY += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+      if (line) ctx.fillText(line, x, currY);
+      return currY + lineHeight;
+    }
+
+    async function shareOrDownloadCanvas(canvas, filename, titleText, successMsg) {
+      try {
+        await navigator.clipboard.writeText('@pastoraluniversitariadc');
+      } catch {}
+
+      const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
+      if (blob && navigator.canShare) {
+        const file = new File([blob], filename, { type: 'image/png' });
+        if (navigator.canShare({ files: [file] })) {
+          try {
+            await navigator.share({
+              files: [file],
+              title: titleText,
+              text: `${titleText} · @pastoraluniversitariadc`
+            });
+            showToast('¡Lista para Stories! @pastoraluniversitariadc copiado para pegar.');
+            return;
+          } catch (err) {
+            if (err && err.name === 'AbortError') return;
+          }
+        }
+      }
+
+      const link = document.createElement('a');
+      link.download = filename;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+      showToast(successMsg);
+    }
+
+    async function shareDayStory(item) {
+      const theme = WEEK_PALETTE[item.week];
+      const campus = document.getElementById('storyCampusSelect')?.value || '';
+      const canvas = document.createElement('canvas');
+      canvas.width = 1080;
+      canvas.height = 1920;
+      const ctx = canvas.getContext('2d');
+
+      const isNight = activeStoryTheme === 'night';
+      const isPaper = activeStoryTheme === 'paper';
+
+      // Fondo general según estilo elegido
+      ctx.fillStyle = isNight ? '#0B1B3B' : (isPaper ? '#FAF7F0' : theme.soft);
+      ctx.fillRect(0, 0, 1080, 1920);
+
+      // Franja superior con los 4 colores de la Pastoral
+      ['#004B9B', '#00A9CE', '#F03A47', '#F7BE00'].forEach((c, i) => {
+        ctx.fillStyle = c;
+        ctx.fillRect(i * 270, 0, 270, 28);
+      });
+
+      // Sombra y tarjeta central
+      ctx.fillStyle = isNight ? '#F7BE00' : '#121826';
+      ctx.fillRect(102, 222, 900, 1410);
+      ctx.fillStyle = isNight ? '#13244A' : '#FFFFFF';
+      ctx.fillRect(86, 206, 900, 1410);
+      ctx.strokeStyle = isNight ? '#F7BE00' : '#121826';
+      ctx.lineWidth = 6;
+      ctx.strokeRect(86, 206, 900, 1410);
+
+      // Cabecera
+      const headBg = isNight ? '#0B1B3B' : (isPaper ? '#FAF7F0' : theme.bg);
+      const headFg = isNight ? '#FFFFFF' : (isPaper ? '#121826' : theme.fg);
+      ctx.fillStyle = headBg;
+      ctx.fillRect(89, 209, 894, 340);
+
+      // Mini logo 4 ventanas
+      const wx = 148, wy = 268;
+      ctx.fillStyle = '#004B9B'; ctx.fillRect(wx, wy, 26, 26);
+      ctx.fillStyle = '#00A9CE'; ctx.fillRect(wx + 32, wy, 26, 26);
+      ctx.fillStyle = '#F03A47'; ctx.fillRect(wx, wy + 32, 26, 26);
+      ctx.fillStyle = '#F7BE00'; ctx.fillRect(wx + 32, wy + 32, 26, 26);
+
+      ctx.fillStyle = headFg;
+      ctx.font = '700 32px Quicksand, sans-serif';
+      ctx.fillText(`ADVIENTO 2026 · DÍA ${item.day} DE DICIEMBRE`, 230, 308);
+
+      ctx.font = '800 104px "Bricolage Grotesque", sans-serif';
+      ctx.fillText(item.word, 148, 480);
+
+      if (campus) {
+        ctx.fillStyle = '#F7BE00';
+        ctx.fillRect(148, 510, Math.min(420, campus.length * 24 + 54), 48);
+        ctx.fillStyle = '#121826';
+        ctx.font = '800 28px Quicksand, sans-serif';
+        ctx.fillText(campus.toUpperCase(), 172, 544);
+      }
+
+      // Versículo
+      ctx.fillStyle = isNight ? '#FFFFFF' : '#121826';
+      ctx.font = 'italic 600 40px Quicksand, sans-serif';
+      let nextY = wrapCanvasText(ctx, item.verse, 148, 650, 770, 56);
+
+      ctx.fillStyle = isNight ? '#F7BE00' : '#4B5565';
+      ctx.font = '700 30px Quicksand, sans-serif';
+      ctx.fillText(item.ref, 148, nextY + 4);
+
+      // Separador
+      ctx.fillStyle = isNight ? '#00A9CE' : theme.bg;
+      ctx.fillRect(148, nextY + 46, 120, 8);
+
+      // Oración
+      ctx.fillStyle = isNight ? '#E8F1FC' : '#121826';
+      ctx.font = '600 38px Quicksand, sans-serif';
+      wrapCanvasText(ctx, item.prayer, 148, nextY + 120, 770, 56);
+
+      // Pregunta para el corazón
+      ctx.fillStyle = isNight ? '#0B1B3B' : '#FFF8DC';
+      ctx.fillRect(148, 1330, 770, 210);
+      ctx.strokeStyle = isNight ? '#F7BE00' : '#121826';
+      ctx.lineWidth = 4;
+      ctx.strokeRect(148, 1330, 770, 210);
+
+      ctx.fillStyle = isNight ? '#F7BE00' : '#121826';
+      ctx.font = '800 30px "Bricolage Grotesque", sans-serif';
+      ctx.fillText('PARA TU CORAZÓN HOY', 184, 1386);
+      ctx.fillStyle = isNight ? '#FFFFFF' : '#121826';
+      ctx.font = '600 34px Quicksand, sans-serif';
+      wrapCanvasText(ctx, item.question, 184, 1440, 700, 46);
+
+      // Pie de marca Instagram
+      ctx.fillStyle = isNight ? '#FFFFFF' : '#121826';
+      ctx.font = '800 38px "Bricolage Grotesque", sans-serif';
+      ctx.fillText('@pastoraluniversitariadc', 148, 1738);
+      ctx.fillStyle = isNight ? '#A0B5EA' : '#4B5565';
+      ctx.font = '700 30px Quicksand, sans-serif';
+      ctx.fillText('pastoraluniversitaria.es/adviento', 148, 1792);
+
+      await shareOrDownloadCanvas(
+        canvas,
+        `adviento-dia-${item.day}-${item.word.toLowerCase()}.png`,
+        `Adviento Día ${item.day} · ${item.word}`,
+        `Story Día ${item.day} descargada y @pastoraluniversitariadc copiado.`
+      );
+    }
+
+    async function shareStreakStory() {
+      const count = prayedDays.size;
+      const canvas = document.createElement('canvas');
+      canvas.width = 1080;
+      canvas.height = 1920;
+      const ctx = canvas.getContext('2d');
+
+      ctx.fillStyle = '#0B1B3B';
+      ctx.fillRect(0, 0, 1080, 1920);
+
+      ['#004B9B', '#00A9CE', '#F03A47', '#F7BE00'].forEach((c, i) => {
+        ctx.fillStyle = c;
+        ctx.fillRect(i * 270, 0, 270, 28);
+      });
+
+      // Tarjeta de racha
+      ctx.fillStyle = '#F7BE00';
+      ctx.fillRect(102, 232, 900, 1380);
+      ctx.fillStyle = '#FAF7F0';
+      ctx.fillRect(86, 216, 900, 1380);
+      ctx.strokeStyle = '#121826';
+      ctx.lineWidth = 6;
+      ctx.strokeRect(86, 216, 900, 1380);
+
+      ctx.fillStyle = '#004B9B';
+      ctx.font = '800 34px Quicksand, sans-serif';
+      ctx.fillText('MI CAMINO DE ADVIENTO 2026', 148, 324);
+
+      ctx.fillStyle = '#121826';
+      ctx.font = '800 132px "Bricolage Grotesque", sans-serif';
+      ctx.fillText(`${count} / 24`, 148, 480);
+
+      ctx.fillStyle = '#4B5565';
+      ctx.font = '700 38px Quicksand, sans-serif';
+      ctx.fillText('ventanas de oración abiertas', 148, 545);
+
+      // Rejilla visual 6x4 de las 24 casillas
+      const startX = 148, startY = 630, box = 114, gap = 18;
+      DAYS_DATA.forEach((d, idx) => {
+        const col = idx % 6;
+        const row = Math.floor(idx / 6);
+        const x = startX + col * (box + gap);
+        const y = startY + row * (box + gap);
+        const done = prayedDays.has(d.day);
+        const wk = WEEK_PALETTE[d.week];
+        ctx.fillStyle = done ? wk.bg : '#EAE4D7';
+        ctx.fillRect(x, y, box, box);
+        ctx.strokeStyle = '#121826';
+        ctx.lineWidth = 3;
+        ctx.strokeRect(x, y, box, box);
+        ctx.fillStyle = done ? wk.fg : '#7D786E';
+        ctx.font = '800 38px "Bricolage Grotesque", sans-serif';
+        ctx.fillText(String(d.day), x + 22, y + 70);
+      });
+
+      ctx.fillStyle = '#121826';
+      ctx.font = '700 38px Quicksand, sans-serif';
+      wrapCanvasText(ctx, '¡Únete al Calendario de Adviento de la Pastoral Universitaria!', 148, 1270, 770, 54);
+
+      ctx.fillStyle = '#F03A47';
+      ctx.fillRect(148, 1410, 520, 74);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = '800 34px "Bricolage Grotesque", sans-serif';
+      ctx.fillText('pastoraluniversitaria.es/adviento', 176, 1458);
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = '800 40px "Bricolage Grotesque", sans-serif';
+      ctx.fillText('@pastoraluniversitariadc', 148, 1745);
+      ctx.fillStyle = '#A0B5EA';
+      ctx.font = '700 30px Quicksand, sans-serif';
+      ctx.fillText('Diócesis de Cartagena · UMU · UPCT · UCAM', 148, 1798);
+
+      await shareOrDownloadCanvas(
+        canvas,
+        `mi-racha-adviento-${count}-24.png`,
+        `Mi Adviento 2026: ${count}/24 ventanas abiertas`,
+        `¡Tarjeta de racha (${count}/24) descargada! @pastoraluniversitariadc copiado.`
+      );
+    }
+
+    document.getElementById('dialogCloseBtn').addEventListener('click', () => closeTopLayer(dialogEl));
+
+    document.querySelectorAll('.story-theme-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeStoryTheme = btn.dataset.storyTheme;
+        document.querySelectorAll('.story-theme-btn').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      });
+    });
+
+    document.getElementById('togglePrayedBtn').addEventListener('click', () => {
+      if (prayedDays.has(activeDayNum)) {
+        prayedDays.delete(activeDayNum);
+        showToast(`Día ${activeDayNum} desmarcado.`);
+      } else {
+        prayedDays.add(activeDayNum);
+        showToast(`¡Día ${activeDayNum} marcado como rezado!`);
+      }
+      savePrayedSet(prayedDays);
+      populateDialog(activeDayNum);
+      renderCalendar();
+    });
+
+    document.getElementById('downloadStoryBtn').addEventListener('click', () => {
+      const item = DAYS_DATA.find((d) => d.day === activeDayNum);
+      if (item) shareDayStory(item);
+    });
+
+    document.getElementById('shareStreakBtn').addEventListener('click', shareStreakStory);
+    document.getElementById('ringStreakBtn').addEventListener('click', shareStreakStory);
+    document.getElementById('ringTodayBtn').addEventListener('click', () => openTodayBtn.click());
+
+    document.querySelectorAll('.quick-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const textarea = document.getElementById('intText');
+        const preset = chip.dataset.preset;
+        textarea.value = textarea.value.trim() ? `${textarea.value.trim()} ${preset}` : preset;
+        textarea.focus();
+      });
+    });
+
+    document.getElementById('copyShareBtn').addEventListener('click', async () => {
+      const item = DAYS_DATA.find((d) => d.day === activeDayNum);
+      if (!item) return;
+      const shareText = `Adviento Día ${item.day} · ${item.word.toUpperCase()}\n\n${item.verse} (${item.ref})\n\n${item.prayer}\n\n@pastoraluniversitariadc · pastoraluniversitaria.es/adviento`;
+      try {
+        await navigator.clipboard.writeText(shareText);
+        showToast('Oración copiada al portapapeles.');
+      } catch {
+        showToast('Selecciona el texto para copiarlo y compartirlo.');
+      }
+    });
+
+    document.getElementById('prevDayBtn').addEventListener('click', () => {
+      if (activeDayNum > 1) populateDialog(activeDayNum - 1);
+    });
+
+    document.getElementById('nextDayBtn').addEventListener('click', () => {
+      if (activeDayNum < getUnlockedMaxDay()) populateDialog(activeDayNum + 1);
+    });
+
+    document.querySelectorAll('.filter-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        currentFilter = chip.dataset.filter;
+        document.querySelectorAll('.filter-chip').forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+        renderCalendar();
+      });
+    });
+
+    previewToggle.addEventListener('change', () => {
+      renderCalendar();
+      showToast(previewToggle.checked ? 'Vista previa activada (24 ventanas abiertas).' : 'Modo fecha real activado.');
+    });
+
+    openTodayBtn.addEventListener('click', () => {
+      const unlockedMax = getUnlockedMaxDay();
+      if (unlockedMax >= 1) {
+        openDayDialog(unlockedMax);
+      } else if (SHOW_PREVIEW_TOGGLE) {
+        previewToggle.checked = true;
+        renderCalendar();
+        openDayDialog(1);
+        showToast('Adviento empieza el 1 de diciembre. Activamos la Vista Previa en el Día 1.');
+      } else {
+        showToast('La primera ventana se abre el 1 de diciembre. ¡Te esperamos!');
+      }
+    });
+
+    document.getElementById('intentionForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('intName').value.trim() || 'Anónimo';
+      const uni = document.getElementById('intUni').value;
+      const text = document.getElementById('intText').value.trim();
+      if (!text) return;
+
+      try {
+        const list = JSON.parse(localStorage.getItem(STORAGE_KEY_INTENTIONS) || '[]');
+        list.push({ name, uni, text, date: new Date().toISOString() });
+        localStorage.setItem(STORAGE_KEY_INTENTIONS, JSON.stringify(list));
+      } catch {}
+
+      const fb = document.getElementById('intentionFeedback');
+      fb.textContent = `¡Gracias, ${name}! Hemos recogido tu intención (${uni}) para llevarla a nuestra oración de Adviento. `;
+      const igLink = document.createElement('a');
+      igLink.href = 'https://www.instagram.com/pastoraluniversitariadc/';
+      igLink.target = '_blank';
+      igLink.rel = 'noopener noreferrer';
+      igLink.style.textDecoration = 'underline';
+      igLink.style.color = 'var(--pu-blue)';
+      igLink.textContent = 'Síguenos también en las Stories de @pastoraluniversitariadc →';
+      fb.appendChild(igLink);
+      fb.classList.add('is-visible');
+      e.target.reset();
+    });
+
+    if (SHOW_PREVIEW_TOGGLE && getRealUnlockedDay() === 0) {
+      previewToggle.checked = true;
+    }
+
+    renderCalendar();
+  </script>
+</body>
+</html>

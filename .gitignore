@@ -1,0 +1,5 @@
+# Archivos privados locales (no subir a GitHub)
+chat.txt
+*.url
+.DS_Store
+Thumbs.db
