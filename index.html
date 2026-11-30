@@ -908,7 +908,7 @@
       display: grid;
       grid-template-columns: 1fr 1.05fr;
       gap: 32px;
-      align-items: start;
+      align-items: stretch;
     }
 
     .community-grid > * {
@@ -920,12 +920,15 @@
     }
 
     .ig-feature-card {
-      background: var(--pu-navy-deep);
-      color: var(--pu-white);
+      background: var(--pu-white);
+      color: var(--pu-ink);
       border: 2px solid var(--pu-ink);
       border-radius: var(--radius-lg);
       padding: 30px;
       box-shadow: 8px 8px 0 var(--pu-cyan);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
     }
 
     .ig-profile-row {
@@ -939,9 +942,9 @@
       width: 58px;
       height: 58px;
       border-radius: 50%;
-      background: var(--pu-white);
+      background: var(--pu-paper);
       padding: 6px;
-      border: 3px solid var(--pu-yellow);
+      border: 2.5px solid var(--pu-cyan);
       object-fit: contain;
       flex-shrink: 0;
     }
@@ -950,50 +953,60 @@
       font-family: var(--font-display);
       font-size: 1.08rem;
       font-weight: 800;
-      color: var(--pu-white);
+      color: var(--pu-ink);
     }
 
     .ig-bio {
       font-size: 0.85rem;
-      color: rgba(255, 255, 255, 0.78);
+      font-weight: 600;
+      color: var(--pu-ink-soft);
     }
 
     .ig-feature-card h2 {
-      color: var(--pu-white);
-      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      color: var(--pu-ink);
+      font-size: clamp(1.5rem, 2.8vw, 1.9rem);
       margin-bottom: 12px;
     }
 
     .ig-feature-card p {
-      color: rgba(255, 255, 255, 0.88);
-      margin: 0 0 18px;
-      font-weight: 500;
+      color: var(--pu-ink-soft);
+      margin: 0 0 20px;
+      font-weight: 600;
+    }
+
+    .ig-feature-card .btn-coral {
+      align-self: flex-start;
     }
 
     .ig-steps-list {
       list-style: none;
-      margin: 22px 0 0;
-      padding: 18px 0 0;
-      border-top: 1px dashed rgba(255, 255, 255, 0.22);
+      margin: auto 0 0;
+      padding: 20px 0 0;
+      border-top: 1.5px dashed var(--pu-border);
       display: flex;
       flex-direction: column;
       gap: 12px;
-      font-size: 0.9rem;
-      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--pu-ink);
     }
 
     .ig-steps-list li {
       display: flex;
       align-items: flex-start;
       gap: 10px;
+      background: var(--pu-paper);
+      border: 1px solid var(--pu-border);
+      border-radius: 12px;
+      padding: 10px 12px;
     }
 
     .ig-steps-list li span {
       width: 24px;
       height: 24px;
       border-radius: 50%;
-      background: var(--pu-yellow);
-      color: var(--pu-ink);
+      background: var(--pu-cyan);
+      color: var(--pu-white);
       font-family: var(--font-display);
       font-weight: 800;
       font-size: 0.82rem;
@@ -1006,7 +1019,7 @@
     .ig-steps-list code {
       font-family: var(--font-body);
       font-weight: 700;
-      color: var(--pu-yellow);
+      color: var(--pu-blue);
     }
 
     .intention-card {
@@ -1015,6 +1028,9 @@
       border-radius: var(--radius-lg);
       padding: 30px;
       box-shadow: 8px 8px 0 var(--pu-yellow);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
     }
 
     .intention-card h3 {
