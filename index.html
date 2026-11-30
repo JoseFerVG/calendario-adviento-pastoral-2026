@@ -909,29 +909,38 @@
       padding: 28px 30px;
       box-shadow: var(--shadow-card);
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
       gap: 28px;
       align-items: center;
     }
 
+    .ig-feature-card > * {
+      min-width: 0;
+    }
+
     @media (max-width: 820px) {
       .ig-feature-card {
-        grid-template-columns: 1fr;
-        padding: 22px 18px;
-        gap: 20px;
+        grid-template-columns: minmax(0, 1fr);
+        padding: 20px 16px;
+        gap: 18px;
       }
     }
 
     .ig-profile-row {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       margin-bottom: 14px;
+      min-width: 0;
+    }
+
+    .ig-profile-row > div {
+      min-width: 0;
     }
 
     .ig-avatar {
-      width: 54px;
-      height: 54px;
+      width: 50px;
+      height: 50px;
       border-radius: 50%;
       background: var(--pu-white);
       padding: 6px;
@@ -942,27 +951,32 @@
 
     .ig-handle {
       font-family: var(--font-display);
-      font-size: 1.06rem;
+      font-size: 1.02rem;
       font-weight: 800;
       color: var(--pu-ink);
+      overflow-wrap: anywhere;
     }
 
     .ig-bio {
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 600;
       color: var(--pu-ink-soft);
+      overflow-wrap: break-word;
     }
 
     .ig-feature-card h2 {
       color: var(--pu-ink);
-      font-size: clamp(1.45rem, 2.6vw, 1.85rem);
+      font-size: clamp(1.32rem, 2.6vw, 1.85rem);
       margin-bottom: 10px;
+      overflow-wrap: break-word;
     }
 
     .ig-feature-card p {
       color: var(--pu-ink-soft);
       margin: 0 0 18px;
       font-weight: 600;
+      font-size: 0.94rem;
+      overflow-wrap: break-word;
     }
 
     .ig-steps-list {
@@ -972,7 +986,7 @@
       display: flex;
       flex-direction: column;
       gap: 10px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
       color: var(--pu-ink);
     }
@@ -984,7 +998,13 @@
       background: var(--pu-white);
       border: 1px solid var(--pu-border);
       border-radius: 12px;
-      padding: 12px 14px;
+      padding: 11px 12px;
+      min-width: 0;
+    }
+
+    .ig-steps-list li > div {
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
 
     .ig-steps-list li span {
@@ -1379,6 +1399,10 @@
       .day-card { min-height: 142px; padding: 14px 12px; }
       .day-number { font-size: 1.8rem; }
       .day-word { font-size: 0.98rem; }
+      .ig-feature-card { padding: 18px 14px; }
+      .ig-avatar { width: 42px; height: 42px; }
+      .ig-handle { font-size: 0.94rem; }
+      .ig-feature-card .btn { width: 100%; }
     }
   </style>
 </head>
