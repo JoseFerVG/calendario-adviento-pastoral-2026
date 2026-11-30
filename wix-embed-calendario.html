@@ -31,25 +31,25 @@
       --pu-yellow: #F7BE00;       /* Ventana 4 · Semana 4 (Amor / Navidad) */
       --pu-yellow-soft: #FFF8DC;
 
-      /* Superficies cálidas juveniles (estilo papel / zine IG) */
-      --pu-paper: #FAF7F0;
+      /* Superficies limpias integradas con pastoraluniversitaria.es */
+      --pu-paper: #F7F9FC;
       --pu-white: #FFFFFF;
       --pu-ink: #121826;
       --pu-ink-soft: #4B5565;
       --pu-navy-deep: #0B1B3B;
-      --pu-border: #E6E0D3;
+      --pu-border: #E2E8F0;
 
       /* Tipografía */
       --font-display: 'Bricolage Grotesque', 'Quicksand', system-ui, sans-serif;
       --font-body: 'Quicksand', system-ui, -apple-system, sans-serif;
       --font-hand: 'Caveat', cursive;
 
-      /* Radios y sombras táctiles estilo sticker/editorial */
+      /* Radios y sombras suaves integradas con la web */
       --radius-sm: 10px;
-      --radius-md: 18px;
-      --radius-lg: 26px;
-      --shadow-card: 0 4px 16px rgba(18, 24, 38, 0.06);
-      --shadow-pop: 0 8px 0 rgba(18, 24, 38, 0.08);
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-card: 0 4px 18px rgba(11, 27, 59, 0.06);
+      --shadow-pop: 0 10px 26px rgba(11, 27, 59, 0.09);
       --shadow-dialog: 0 28px 70px rgba(11, 27, 59, 0.28);
     }
 
@@ -66,9 +66,7 @@
       margin: 0;
       font-family: var(--font-body);
       color: var(--pu-ink);
-      background-color: var(--pu-paper);
-      background-image: radial-gradient(rgba(18, 24, 38, 0.045) 1px, transparent 1px);
-      background-size: 22px 22px;
+      background-color: var(--pu-white);
       line-height: 1.6;
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
@@ -170,7 +168,7 @@
        HERO JOVEN — VENTANA DE LA PASTORAL + ADVIENTO
        ========================================================================== */
     .advent-hero {
-      padding: 52px 0 44px;
+      padding: 40px 0 32px;
       position: relative;
     }
 
@@ -190,7 +188,7 @@
       flex-wrap: wrap;
       align-items: center;
       gap: 10px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .ig-pill {
@@ -200,11 +198,16 @@
       font-size: 0.85rem;
       font-weight: 700;
       color: var(--pu-ink);
-      background: var(--pu-white);
-      border: 1.5px solid var(--pu-ink);
+      background: var(--pu-paper);
+      border: 1.5px solid var(--pu-border);
       padding: 6px 14px;
       border-radius: 999px;
-      box-shadow: 3px 3px 0 var(--pu-yellow);
+      transition: border-color 0.18s, background-color 0.18s;
+    }
+
+    .ig-pill:hover {
+      border-color: var(--pu-blue);
+      background: var(--pu-blue-soft);
     }
 
     .hand-note {
@@ -257,19 +260,19 @@
       gap: 12px;
     }
 
-    /* Botones táctiles modernos */
+    /* Botones modernos integrados con pastoraluniversitaria.es */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
       font-family: var(--font-body);
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       font-weight: 700;
-      padding: 13px 22px;
+      padding: 12px 22px;
       border-radius: 999px;
-      border: 2px solid var(--pu-ink);
-      transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+      border: 1.5px solid transparent;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
     }
 
     .btn:focus-visible {
@@ -279,59 +282,52 @@
 
     .btn-primary {
       background: var(--pu-blue);
-      border-color: var(--pu-ink);
       color: var(--pu-white);
-      box-shadow: 4px 4px 0 var(--pu-ink);
+      box-shadow: 0 6px 16px rgba(0, 75, 155, 0.22);
     }
 
     .btn-primary:hover {
-      transform: translate(-1px, -1px);
-      box-shadow: 5px 5px 0 var(--pu-ink);
-    }
-
-    .btn-primary:active {
-      transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0 var(--pu-ink);
+      background: #003A7A;
+      transform: translateY(-1px);
     }
 
     .btn-secondary {
       background: var(--pu-white);
+      border-color: var(--pu-border);
       color: var(--pu-ink);
-      box-shadow: 4px 4px 0 var(--pu-border);
     }
 
     .btn-secondary:hover {
-      background: var(--pu-yellow-soft);
-      transform: translate(-1px, -1px);
-      box-shadow: 5px 5px 0 var(--pu-ink);
+      background: var(--pu-paper);
+      border-color: var(--pu-blue);
+      color: var(--pu-blue);
     }
 
     .btn-coral {
       background: var(--pu-coral);
       color: var(--pu-white);
-      box-shadow: 4px 4px 0 var(--pu-ink);
+      box-shadow: 0 6px 16px rgba(240, 58, 71, 0.22);
     }
 
     .btn-coral:hover {
-      transform: translate(-1px, -1px);
-      box-shadow: 5px 5px 0 var(--pu-ink);
+      background: #D92B38;
+      transform: translateY(-1px);
     }
 
     .btn-sm {
-      font-size: 0.85rem;
-      padding: 9px 15px;
-      box-shadow: 3px 3px 0 var(--pu-ink);
+      font-size: 0.84rem;
+      padding: 8px 15px;
     }
 
     /* ==========================================================================
        TARJETA "LA VENTANA DE LA PASTORAL" (4 Colores del Logo = 4 Semanas)
        ========================================================================== */
     .pastoral-window-card {
-      background: var(--pu-white);
-      border: 2px solid var(--pu-ink);
+      background: var(--pu-paper);
+      border: 1.5px solid var(--pu-border);
       border-radius: var(--radius-lg);
-      padding: 22px;
-      box-shadow: 8px 8px 0 var(--pu-ink);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
     }
 
     .window-card-head {
@@ -455,15 +451,15 @@
     }
 
     .stories-bar {
-      background: var(--pu-white);
-      border: 2px solid var(--pu-ink);
-      border-radius: var(--radius-lg);
+      background: var(--pu-paper);
+      border: 1.5px solid var(--pu-border);
+      border-radius: var(--radius-md);
       padding: 16px 20px;
-      box-shadow: 5px 5px 0 rgba(18, 24, 38, 0.08);
+      box-shadow: var(--shadow-card);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 18px;
+      gap: 16px;
       flex-wrap: wrap;
     }
 
@@ -641,17 +637,17 @@
     }
 
     .toolbar-card {
-      background: var(--pu-white);
-      border: 2px solid var(--pu-ink);
+      background: var(--pu-paper);
+      border: 1.5px solid var(--pu-border);
       border-radius: var(--radius-md);
       padding: 16px 20px;
-      box-shadow: 5px 5px 0 rgba(18, 24, 38, 0.08);
+      box-shadow: var(--shadow-card);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 14px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     .progress-wrap {
@@ -774,15 +770,15 @@
       flex-direction: column;
       justify-content: space-between;
       text-align: left;
-      min-height: 172px;
+      min-height: 158px;
       padding: 16px;
       border-radius: var(--radius-md);
-      border: 2px solid var(--pu-ink);
+      border: 1.5px solid var(--pu-border);
       background: var(--pu-white);
       color: var(--pu-ink);
-      box-shadow: 4px 4px 0 rgba(18, 24, 38, 0.1);
+      box-shadow: var(--shadow-card);
       overflow: hidden;
-      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
     }
 
     /* Franja de color de la semana (colores del logo de Pastoral) */
@@ -792,7 +788,7 @@
       top: 0;
       left: 0;
       right: 0;
-      height: 7px;
+      height: 6px;
       background: var(--week-color, var(--pu-blue));
     }
 
@@ -802,8 +798,9 @@
     .day-card[data-week="4"] { --week-color: var(--pu-yellow); --week-tint: var(--pu-yellow-soft); }
 
     .day-card:hover:not(.is-locked) {
-      transform: translate(-2px, -3px);
-      box-shadow: 6px 6px 0 var(--pu-ink);
+      transform: translateY(-3px);
+      border-color: var(--week-color);
+      box-shadow: var(--shadow-pop);
     }
 
     .day-card:focus-visible {
@@ -903,51 +900,45 @@
     }
 
     /* ==========================================================================
-       SECCIÓN PASTORAL + INSTAGRAM (@pastoraluniversitariadc) + BUZÓN
+       SECCIÓN COMUNIDAD INSTAGRAM (@pastoraluniversitariadc) — BLOQUE ÚNICO
        ========================================================================== */
     .community-section {
-      padding: 56px 0 72px;
-    }
-
-    .community-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.05fr;
-      gap: 32px;
-      align-items: stretch;
-    }
-
-    .community-grid > * {
-      min-width: 0;
-    }
-
-    @media (max-width: 860px) {
-      .community-grid { grid-template-columns: 1fr; }
+      padding: 20px 0 56px;
     }
 
     .ig-feature-card {
-      background: var(--pu-white);
+      background: var(--pu-paper);
       color: var(--pu-ink);
-      border: 2px solid var(--pu-ink);
+      border: 1.5px solid var(--pu-border);
       border-radius: var(--radius-lg);
-      padding: 30px;
-      box-shadow: 8px 8px 0 var(--pu-cyan);
-      display: flex;
-      flex-direction: column;
-      height: 100%;
+      padding: 28px 30px;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (max-width: 820px) {
+      .ig-feature-card {
+        grid-template-columns: 1fr;
+        padding: 22px 18px;
+        gap: 20px;
+      }
     }
 
     .ig-profile-row {
       display: flex;
       align-items: center;
       gap: 14px;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
 
     .ig-avatar {
-      width: 58px;
-      height: 58px;
+      width: 54px;
+      height: 54px;
       border-radius: 50%;
-      background: var(--pu-paper);
+      background: var(--pu-white);
       padding: 6px;
       border: 2.5px solid var(--pu-cyan);
       object-fit: contain;
@@ -956,42 +947,37 @@
 
     .ig-handle {
       font-family: var(--font-display);
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       font-weight: 800;
       color: var(--pu-ink);
     }
 
     .ig-bio {
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 600;
       color: var(--pu-ink-soft);
     }
 
     .ig-feature-card h2 {
       color: var(--pu-ink);
-      font-size: clamp(1.5rem, 2.8vw, 1.9rem);
-      margin-bottom: 12px;
+      font-size: clamp(1.45rem, 2.6vw, 1.85rem);
+      margin-bottom: 10px;
     }
 
     .ig-feature-card p {
       color: var(--pu-ink-soft);
-      margin: 0 0 20px;
+      margin: 0 0 18px;
       font-weight: 600;
-    }
-
-    .ig-feature-card .btn-coral {
-      align-self: flex-start;
     }
 
     .ig-steps-list {
       list-style: none;
-      margin: auto 0 0;
-      padding: 20px 0 0;
-      border-top: 1.5px dashed var(--pu-border);
+      margin: 0;
+      padding: 0;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      font-size: 0.92rem;
+      gap: 10px;
+      font-size: 0.9rem;
       font-weight: 600;
       color: var(--pu-ink);
     }
@@ -1000,17 +986,17 @@
       display: flex;
       align-items: flex-start;
       gap: 10px;
-      background: var(--pu-paper);
+      background: var(--pu-white);
       border: 1px solid var(--pu-border);
       border-radius: 12px;
-      padding: 10px 12px;
+      padding: 12px 14px;
     }
 
     .ig-steps-list li span {
       width: 24px;
       height: 24px;
       border-radius: 50%;
-      background: var(--pu-cyan);
+      background: var(--pu-blue);
       color: var(--pu-white);
       font-family: var(--font-display);
       font-weight: 800;
@@ -1025,17 +1011,6 @@
       font-family: var(--font-body);
       font-weight: 700;
       color: var(--pu-blue);
-    }
-
-    .intention-card {
-      background: var(--pu-white);
-      border: 2px solid var(--pu-ink);
-      border-radius: var(--radius-lg);
-      padding: 30px;
-      box-shadow: 8px 8px 0 var(--pu-yellow);
-      display: flex;
-      flex-direction: column;
-      height: 100%;
     }
 
     .intention-card h3 {
@@ -1387,14 +1362,32 @@
       justify-content: space-between;
       gap: 12px;
     }
+    @media (max-width: 600px) {
+      .container { padding: 0 16px; }
+      .advent-hero { padding: 28px 0 24px; }
+      .hero-actions { flex-direction: column; }
+      .hero-actions .btn { width: 100%; }
+      .stories-bar { padding: 14px; }
+      .stories-rings {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        gap: 10px;
+      }
+      .story-ring-btn {
+        width: 100%;
+        padding: 6px 10px 6px 6px;
+        font-size: 0.8rem;
+      }
+      .toolbar-card { padding: 14px; }
+      .progress-wrap { flex-wrap: wrap; }
+      .day-card { min-height: 142px; padding: 14px 12px; }
+      .day-number { font-size: 1.8rem; }
+      .day-word { font-size: 0.98rem; }
+    }
   </style>
 </head>
 <body>
-  <!-- Franja con los 4 colores oficiales del logo de la Pastoral -->
-  <div class="pastoral-ribbon" aria-hidden="true">
-    <span></span><span></span><span></span><span></span>
-  </div>
-
   <main>
     <!-- HERO -->
     <section class="advent-hero">
@@ -1420,7 +1413,7 @@
 
           <div class="hero-actions">
             <button type="button" class="btn btn-primary" id="openTodayBtn">Abrir la ventana de hoy</button>
-            <a href="#intenciones" class="btn btn-secondary">Deja tu intención de oración</a>
+            <a href="https://www.instagram.com/pastoraluniversitariadc/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Seguir en Instagram</a>
           </div>
         </div>
 
@@ -1484,13 +1477,13 @@
               <span class="ring-circle"><span class="ring-inner" id="ringStreakCount">0/24</span></span>
               <span>Subir mi racha a IG</span>
             </button>
-            <a class="story-ring-btn" href="#intenciones">
+            <a class="story-ring-btn" href="https://www.instagram.com/pastoraluniversitariadc/" target="_blank" rel="noopener noreferrer">
               <span class="ring-circle"><span class="ring-inner">?</span></span>
               <span>Pregunta Stories</span>
             </a>
-            <a class="story-ring-btn" href="https://www.instagram.com/pastoraluniversitariadc/" target="_blank" rel="noopener noreferrer">
+            <a class="story-ring-btn" href="#comunidad">
               <span class="ring-circle"><span class="ring-inner">IG</span></span>
-              <span>Ver perfil oficial</span>
+              <span>Cómo participar</span>
             </a>
           </div>
         </div>
@@ -1532,69 +1525,35 @@
       </div>
     </section>
 
-    <!-- COMUNIDAD: INSTAGRAM + VIDA DE LA PASTORAL + BUZÓN DE INTENCIONES -->
-    <section class="community-section" id="intenciones" aria-labelledby="communityHeading">
-      <div class="container community-grid">
+    <!-- COMUNIDAD INSTAGRAM (@pastoraluniversitariadc) -->
+    <section class="community-section" id="comunidad" aria-labelledby="communityHeading">
+      <div class="container">
         <div class="ig-feature-card">
-          <div class="ig-profile-row">
-            <img class="ig-avatar" src="https://static.wixstatic.com/media/f4cf93_e4f0ee442e7b43349ae6c1088bac3592%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/f4cf93_e4f0ee442e7b43349ae6c1088bac3592%7Emv2.png" alt="Avatar Pastoral Universitaria DC">
-            <div>
-              <div class="ig-handle">@pastoraluniversitariadc</div>
-              <div class="ig-bio">Pastoral Universitaria · Diócesis de Cartagena</div>
+          <div>
+            <div class="ig-profile-row">
+              <img class="ig-avatar" src="https://static.wixstatic.com/media/f4cf93_e4f0ee442e7b43349ae6c1088bac3592%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/f4cf93_e4f0ee442e7b43349ae6c1088bac3592%7Emv2.png" alt="Avatar Pastoral Universitaria DC">
+              <div>
+                <div class="ig-handle">@pastoraluniversitariadc</div>
+                <div class="ig-bio">Pastoral Universitaria · Diócesis de Cartagena</div>
+              </div>
             </div>
+
+            <h2 id="communityHeading">Lo vivimos en la web y en Instagram</h2>
+            <p>
+              Cada mañana lanzamos en Stories la pregunta del día para recoger por qué te vendría bien rezar este Adviento.
+              Dentro de cada ventana puedes personalizar y compartir tu <strong>tarjeta vertical (9:16)</strong> lista para Stories.
+            </p>
+
+            <a class="btn btn-coral btn-sm" href="https://www.instagram.com/pastoraluniversitariadc/" target="_blank" rel="noopener noreferrer">
+              Participar en Instagram Stories
+            </a>
           </div>
-
-          <h2 id="communityHeading">Lo vivimos en la web, en Instagram y en el campus</h2>
-          <p>
-            Cada mañana lanzamos en Stories la pregunta del día para recoger por qué te vendría bien rezar este Adviento.
-            Además, dentro de cada ventana puedes <strong>descargar tu tarjeta vertical (9:16)</strong> lista para subir a tus Stories y mencionarnos.
-          </p>
-
-          <a class="btn btn-coral btn-sm" href="https://www.instagram.com/pastoraluniversitariadc/" target="_blank" rel="noopener noreferrer">
-            Participar en Instagram Stories
-          </a>
 
           <ol class="ig-steps-list" aria-label="Cómo participar en Instagram">
             <li><span>1</span><div>Abre tu ventana del día y elige tu estilo de Story (Color, Papel o Noche).</div></li>
             <li><span>2</span><div>Pulsa <strong>Compartir en Stories</strong> y pega la mención <code>@pastoraluniversitariadc</code>.</div></li>
-            <li><span>3</span><div>Responde a la pregunta diaria en nuestras Stories o en el buzón de al lado.</div></li>
+            <li><span>3</span><div>Responde a la pregunta diaria en las Stories de <code>@pastoraluniversitariadc</code>.</div></li>
           </ol>
-        </div>
-
-        <div class="intention-card">
-          <span class="hand-note" style="color:var(--pu-blue);margin-bottom:4px;">Inspira nuestras próximas Stories</span>
-          <h3>¿Por qué quieres que recemos este Adviento?</h3>
-          <p>Elige un tema rápido o escribe tu petición (anónima si prefieres). Recogeremos las más repetidas en las Stories de <strong>@pastoraluniversitariadc</strong> y en nuestra oración de Adviento.</p>
-          <div class="quick-intentions" aria-label="Temas rápidos de oración">
-            <button type="button" class="quick-chip" data-preset="Por calma y confianza en los exámenes de diciembre.">Calma en exámenes</button>
-            <button type="button" class="quick-chip" data-preset="Por mi familia y el ambiente en casa esta Navidad.">Mi familia</button>
-            <button type="button" class="quick-chip" data-preset="Por luz para discernir mi vocación y mi futuro.">Vocación y futuro</button>
-            <button type="button" class="quick-chip" data-preset="Por un amigo que está pasando un momento difícil.">Por un amigo</button>
-            <button type="button" class="quick-chip" data-preset="Para dar gracias por todo lo bueno de este curso.">Dar gracias</button>
-          </div>
-          <form id="intentionForm">
-            <div class="form-row">
-              <div class="form-field">
-                <label for="intName">Nombre (opcional)</label>
-                <input type="text" id="intName" name="name" placeholder="Anónimo">
-              </div>
-              <div class="form-field">
-                <label for="intUni">Tu universidad</label>
-                <select id="intUni" name="university">
-                  <option value="UMU">UMU</option>
-                  <option value="UPCT">UPCT</option>
-                  <option value="UCAM">UCAM</option>
-                  <option value="Otra">Otra / Antiguo alumno</option>
-                </select>
-              </div>
-            </div>
-            <div class="form-field">
-              <label for="intText">Tu intención de oración</label>
-              <textarea id="intText" name="intention" rows="4" required placeholder="Ej. Por calma en los exámenes de diciembre, por mi familia, por discernir mi vocación..."></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width:100%;">Enviar al buzón de oración</button>
-            <div class="form-feedback" id="intentionFeedback" role="status" aria-live="polite"></div>
-          </form>
         </div>
       </div>
     </section>
@@ -2386,33 +2345,6 @@
       } else {
         showToast('La primera ventana se abre el 1 de diciembre. ¡Te esperamos!');
       }
-    });
-
-    document.getElementById('intentionForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('intName').value.trim() || 'Anónimo';
-      const uni = document.getElementById('intUni').value;
-      const text = document.getElementById('intText').value.trim();
-      if (!text) return;
-
-      try {
-        const list = JSON.parse(localStorage.getItem(STORAGE_KEY_INTENTIONS) || '[]');
-        list.push({ name, uni, text, date: new Date().toISOString() });
-        localStorage.setItem(STORAGE_KEY_INTENTIONS, JSON.stringify(list));
-      } catch {}
-
-      const fb = document.getElementById('intentionFeedback');
-      fb.textContent = `¡Gracias, ${name}! Hemos recogido tu intención (${uni}) para llevarla a nuestra oración de Adviento. `;
-      const igLink = document.createElement('a');
-      igLink.href = 'https://www.instagram.com/pastoraluniversitariadc/';
-      igLink.target = '_blank';
-      igLink.rel = 'noopener noreferrer';
-      igLink.style.textDecoration = 'underline';
-      igLink.style.color = 'var(--pu-blue)';
-      igLink.textContent = 'Síguenos también en las Stories de @pastoraluniversitariadc →';
-      fb.appendChild(igLink);
-      fb.classList.add('is-visible');
-      e.target.reset();
     });
 
     if (SHOW_PREVIEW_TOGGLE && getRealUnlockedDay() === 0) {
