@@ -2145,9 +2145,36 @@
       showToast(successMsg);
     }
 
+    const OFFICIAL_LOGO_ICON_URL = 'https://static.wixstatic.com/media/f4cf93_e4f0ee442e7b43349ae6c1088bac3592%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/f4cf93_e4f0ee442e7b43349ae6c1088bac3592%7Emv2.png';
+    const OFFICIAL_LOGO_FULL_URL = 'https://static.wixstatic.com/media/f4cf93_77c20e6b156e49d9a7b975577b635eaf~mv2.png/v1/fill/w_420,h_236,al_c,q_90/f4cf93_77c20e6b156e49d9a7b975577b635eaf~mv2.png';
+
+    function loadCorsImage(url) {
+      return new Promise((resolve) => {
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        img.onload = () => resolve(img);
+        img.onerror = () => resolve(null);
+        img.src = url;
+      });
+    }
+
+    function drawRoundedRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
     async function shareDayStory(item) {
       const theme = WEEK_PALETTE[item.week];
       const campus = document.getElementById('storyCampusSelect')?.value || '';
+      const [iconImg, fullLogoImg] = await Promise.all([
+        loadCorsImage(OFFICIAL_LOGO_ICON_URL),
+        loadCorsImage(OFFICIAL_LOGO_FULL_URL)
+      ]);
       const canvas = document.createElement('canvas');
       canvas.width = 1080;
       canvas.height = 1920;
@@ -2181,16 +2208,18 @@
       ctx.fillStyle = headBg;
       ctx.fillRect(89, 209, 894, 340);
 
-      // Mini logo 4 ventanas
-      const wx = 148, wy = 268;
-      ctx.fillStyle = '#004B9B'; ctx.fillRect(wx, wy, 26, 26);
-      ctx.fillStyle = '#00A9CE'; ctx.fillRect(wx + 32, wy, 26, 26);
-      ctx.fillStyle = '#F03A47'; ctx.fillRect(wx, wy + 32, 26, 26);
-      ctx.fillStyle = '#F7BE00'; ctx.fillRect(wx + 32, wy + 32, 26, 26);
+      // Logo oficial de Pastoral Universitaria (icono oficial en insignia blanca limpia)
+      const wx = 148, wy = 258, badgeSize = 84;
+      drawRoundedRect(ctx, wx, wy, badgeSize, badgeSize, 18);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fill();
+      if (iconImg) {
+        ctx.drawImage(iconImg, wx + 8, wy + 8, badgeSize - 16, badgeSize - 16);
+      }
 
       ctx.fillStyle = headFg;
       ctx.font = '700 32px Quicksand, sans-serif';
-      ctx.fillText(`ADVIENTO 2026 · DÍA ${item.day} DE DICIEMBRE`, 230, 308);
+      ctx.fillText(`ADVIENTO 2026 · DÍA ${item.day} DE DICIEMBRE`, 254, 312);
 
       ctx.font = '800 104px "Bricolage Grotesque", sans-serif';
       ctx.fillText(item.word, 148, 480);
@@ -2235,13 +2264,20 @@
       ctx.font = '600 34px Quicksand, sans-serif';
       wrapCanvasText(ctx, item.question, 184, 1440, 700, 46);
 
-      // Pie de marca Instagram
+      // Pie de marca oficial Pastoral Universitaria + Instagram
       ctx.fillStyle = isNight ? '#FFFFFF' : '#121826';
       ctx.font = '800 38px "Bricolage Grotesque", sans-serif';
-      ctx.fillText('@pastoraluniversitariadc', 148, 1738);
+      ctx.fillText('@pastoraluniversitariadc', 148, 1742);
       ctx.fillStyle = isNight ? '#A0B5EA' : '#4B5565';
-      ctx.font = '700 30px Quicksand, sans-serif';
-      ctx.fillText('pastoraluniversitaria.es/adviento', 148, 1792);
+      ctx.font = '700 28px Quicksand, sans-serif';
+      ctx.fillText('pastoraluniversitaria.es/adviento-2026', 148, 1794);
+
+      if (fullLogoImg) {
+        drawRoundedRect(ctx, 736, 1682, 250, 142, 18);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fill();
+        ctx.drawImage(fullLogoImg, 750, 1690, 222, 125);
+      }
 
       await shareOrDownloadCanvas(
         canvas,
@@ -2253,6 +2289,10 @@
 
     async function shareStreakStory() {
       const count = prayedDays.size;
+      const [iconImg, fullLogoImg] = await Promise.all([
+        loadCorsImage(OFFICIAL_LOGO_ICON_URL),
+        loadCorsImage(OFFICIAL_LOGO_FULL_URL)
+      ]);
       const canvas = document.createElement('canvas');
       canvas.width = 1080;
       canvas.height = 1920;
@@ -2274,6 +2314,13 @@
       ctx.strokeStyle = '#121826';
       ctx.lineWidth = 6;
       ctx.strokeRect(86, 216, 900, 1380);
+
+      if (iconImg) {
+        drawRoundedRect(ctx, 810, 272, 114, 114, 22);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fill();
+        ctx.drawImage(iconImg, 822, 284, 90, 90);
+      }
 
       ctx.fillStyle = '#004B9B';
       ctx.font = '800 34px Quicksand, sans-serif';
@@ -2311,17 +2358,24 @@
       wrapCanvasText(ctx, '¡Únete al Calendario de Adviento de la Pastoral Universitaria!', 148, 1270, 770, 54);
 
       ctx.fillStyle = '#F03A47';
-      ctx.fillRect(148, 1410, 520, 74);
+      ctx.fillRect(148, 1410, 620, 74);
       ctx.fillStyle = '#FFFFFF';
-      ctx.font = '800 34px "Bricolage Grotesque", sans-serif';
-      ctx.fillText('pastoraluniversitaria.es/adviento', 176, 1458);
+      ctx.font = '800 32px "Bricolage Grotesque", sans-serif';
+      ctx.fillText('pastoraluniversitaria.es/adviento-2026', 176, 1458);
 
       ctx.fillStyle = '#FFFFFF';
       ctx.font = '800 40px "Bricolage Grotesque", sans-serif';
-      ctx.fillText('@pastoraluniversitariadc', 148, 1745);
+      ctx.fillText('@pastoraluniversitariadc', 148, 1742);
       ctx.fillStyle = '#A0B5EA';
-      ctx.font = '700 30px Quicksand, sans-serif';
-      ctx.fillText('Diócesis de Cartagena · UMU · UPCT · UCAM', 148, 1798);
+      ctx.font = '700 28px Quicksand, sans-serif';
+      ctx.fillText('Pastoral Universitaria · Diócesis de Cartagena', 148, 1796);
+
+      if (fullLogoImg) {
+        drawRoundedRect(ctx, 736, 1682, 250, 142, 18);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fill();
+        ctx.drawImage(fullLogoImg, 750, 1690, 222, 125);
+      }
 
       await shareOrDownloadCanvas(
         canvas,
